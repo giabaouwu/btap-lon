@@ -518,3 +518,12 @@ table {
     transform: scale(1.05);
     cursor: pointer;
 }
+.cart-item-img { 
+    width: 80px; 
+    height: 80px;  
+    object-fit: cover; 
+    border-radius: 8px; }
+.qty-btn { 
+    width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; padding: 0; }
+.qty-input { width: 50px; text-align: center; border: 1px solid #dee2e6; }
+.qty-input:focus { outline: none; border-color: var(--primary); }
