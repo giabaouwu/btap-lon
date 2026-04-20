@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <title>Office i3 Economy | Giải Pháp Văn Phòng Tiết Kiệm</title>
+    <style>
+        :root {
+            --office-blue: #0078d4; /* Màu xanh đặc trưng Microsoft Office */
+            --bg-light: #f8f9fa;
+        }
+
+        body { background-color: var(--bg-light); color: #2c3e50; font-family: 'Inter', sans-serif; }
+        
+        .breadcrumb-item a { color: #6c757d; text-decoration: none; }
+        
+        /* Product Card Area */
+        .product-container { background: white; border-radius: 16px; border: 1px solid #e0e0e0; }
+        .img-box { background: #fff; border-radius: 12px; padding: 30px; }
+        .product-main-img { max-height: 380px; transition: 0.3s; }
+        
+        /* Pricing */
+        .price-current { color: var(--office-blue); font-size: 2.5rem; font-weight: 800; }
+        .price-old { text-decoration: line-through; color: #adb5bd; font-size: 1.2rem; }
+        .save-badge { background: #ff4757; color: white; padding: 4px 12px; border-radius: 50px; font-size: 0.8rem; }
+
+        /* Specs */
+        .specs-list li { padding: 12px 0; border-bottom: 1px dashed #eee; font-size: 0.95rem; }
+        .specs-list li i { color: var(--office-blue); width: 25px; }
+
+        /* Review */
+        .rating-summary { background: #f0f7ff; border-radius: 12px; border: 1px solid #d0e7ff; }
+        .review-item { border-bottom: 1px solid #f1f1f1; padding: 20px 0; }
+        .avatar-ui { width: 45px; height: 45px; background: #e2e8f0; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; color: #475569; }
+
+        .btn-buy { background: var(--office-blue); color: white; padding: 15px; border-radius: 10px; font-weight: bold; border: none; transition: 0.3s; }
+        .btn-buy:hover { background: #005a9e; transform: translateY(-2px); color: white; }
+    </style>
+</head>
+<body>
+
+<div class="container mt-5 pb-5">
+
+    <div class="product-container shadow-sm p-4 p-lg-5 mb-5">
+        <div class="row g-5">
+            <div class="col-lg-5">
+                <div class="img-box text-center border mb-3">
+                    <img src="../IMG/pc9.png" class="img-fluid product-main-img" alt="Office i3 PC">
+                </div>
+                <div class="d-flex justify-content-center gap-3">
+                    <div class="p-2 border rounded bg-white shadow-sm" style="width: 70px;"><img src="../IMG/pc9.png" class="img-fluid"></div>
+                    <div class="p-2 border rounded bg-white" style="width: 70px; opacity: 0.5;"><img src="../IMG/pc9.png" class="img-fluid"></div>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="mb-2">
+                    <span class="badge bg-success bg-opacity-10 text-success border border-success border-opacity-25 px-3 py-2">Hàng chính hãng 100%</span>
+                </div>
+                <h1 class="fw-bold mb-3">Office i3 Economy (i3-14100 / 8GB / 256GB)</h1>
+                
+                <div class="d-flex align-items-center gap-2 mb-4">
+                    <div class="text-warning small">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                    </div>
+                    <span class="text-muted small">(312 đánh giá) | Đã bán 1.2k</span>
+                </div>
+
+                <div class="mb-4 bg-light p-3 rounded-3">
+                    <div class="d-flex align-items-baseline gap-3">
+                        <span class="price-current">5.999.000đ</span>
+                        <span class="price-old">7.099.000đ</span>
+                        <span class="save-badge">Tiết kiệm 15%</span>
+                    </div>
+                    <p class="text-danger small mb-0 mt-1"><i class="bi bi-clock-history me-1"></i> Khuyến mãi kết thúc trong 24h tới!</p>
+                </div>
+
+                <ul class="list-unstyled specs-list mb-5">
+                    <li><i class="bi bi-cpu"></i> <strong>CPU:</strong> Intel Core i3-14100 (4 nhân 8 luồng, up to 4.7GHz)</li>
+                    <li><i class="bi bi-memory"></i> <strong>RAM:</strong> 8GB DDR4 Bus 3200MHz (Nâng cấp tối đa 64GB)</li>
+                    <li><i class="bi bi-speedometer2"></i> <strong>SSD:</strong> 256GB M.2 NVMe (Tốc độ khởi động máy < 10 giây)</li>
+                    <li><i class="bi bi-shield-check"></i> <strong>Bảo hành:</strong> 36 tháng lỗi 1 đổi 1</li>
+                    <li><i class="bi bi-gift"></i> <strong>Quà tặng:</strong> Combo Phím Chuột Văn Phòng + Lót chuột</li>
+                </ul>
+
+                <div class="d-grid gap-3">
+                    <button class="btn btn-buy shadow-sm">
+                        <i class="bi bi-cart-plus-fill me-2"></i>MUA NGAY - GIAO NHANH 2H
+                    </button>
+                    <button class="btn btn-outline-secondary py-3">TƯ VẤN CHO DOANH NGHIỆP (SỐ LƯỢNG LỚN)</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="bg-white p-4 rounded-4 shadow-sm mb-4">
+                <h5 class="fw-bold mb-4">Đánh giá thực tế từ người dùng</h5>
+                
+                <div class="rating-summary p-4 mb-4 d-flex align-items-center justify-content-between flex-wrap gap-3">
+                    <div class="text-center">
+                        <h2 class="fw-bold mb-0">4.0/5</h2>
+                        <div class="text-warning small mb-1">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-white border btn-sm rounded-pill px-3 active">Tất cả</button>
+                        <button class="btn btn-white border btn-sm rounded-pill px-3">Có hình ảnh</button>
+                        <button class="btn btn-white border btn-sm rounded-pill px-3">5 sao</button>
+                    </div>
+                </div>
+
+                <div class="review-item">
+                    <div class="d-flex justify-content-between mb-2">
+                        <div class="d-flex align-items-center">
+                            <div class="avatar-ui me-3">H</div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Hoàng Nam</h6>
+                                <small class="text-muted">Đã mua tại chi nhánh Hà Nội</small>
+                            </div>
+                        </div>
+                        <span class="text-warning small"><i class="bi bi-star-fill"></i> 5/5</span>
+                    </div>
+                    <p class="small text-secondary mb-0">Máy rất gọn, chạy các ứng dụng kế toán và Office cực mượt. Trong tầm giá 6 triệu thì không có gì để chê. Shop lắp máy rất gọn gàng.</p>
+                </div>
+
+                <div class="review-item">
+                    <div class="d-flex justify-content-between mb-2">
+                        <div class="d-flex align-items-center">
+                            <div class="avatar-ui me-3">M</div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Minh Thư (Kế toán)</h6>
+                                <small class="text-muted">Đã mua hàng online</small>
+                            </div>
+                        </div>
+                        <span class="text-warning small"><i class="bi bi-star-fill"></i> 4/5</span>
+                    </div>
+                    <p class="small text-secondary mb-0">Hàng giao nhanh, đóng gói kỹ. Máy chạy êm không nghe tiếng ồn, rất phù hợp môi trường văn phòng. Sẽ ủng hộ shop thêm cho công ty.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card border-0 shadow-sm p-4 rounded-4">
+                <h6 class="fw-bold mb-3">Chính sách giao hàng</h6>
+                <div class="d-flex gap-3 mb-3">
+                    <i class="bi bi-truck text-primary fs-4"></i>
+                    <p class="small mb-0">Miễn phí giao hàng trong bán kính 10km quanh showroom.</p>
+                </div>
+                <div class="d-flex gap-3 mb-3">
+                    <i class="bi bi-shield-check text-primary fs-4"></i>
+                    <p class="small mb-0">Lỗi là đổi mới trong 30 ngày đầu tiên (kể cả nguồn, main).</p>
+                </div>
+                <div class="d-flex gap-3">
+                    <i class="bi bi-headphones text-primary fs-4"></i>
+                    <p class="small mb-0">Hỗ trợ cài đặt phần mềm từ xa qua Ultraview trọn đời.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="../JS/bootstrap.bundle.min.js"></script>
+</body>
+</html>

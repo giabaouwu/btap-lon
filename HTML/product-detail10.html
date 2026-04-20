@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../CSS/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <title>PC Gaming Render Pro | i5-13400F & RTX 4060 Ti</title>
+    <style>
+        :root {
+            --tech-purple: #6366f1;
+            --tech-blue: #0ea5e9;
+            --dark-bg: #0f172a;
+        }
+
+        body { background-color: #f8fafc; color: #334155; font-family: 'Segoe UI', system-ui, sans-serif; }
+        
+        /* Breadcrumb */
+        .breadcrumb-item a { color: #64748b; text-decoration: none; transition: 0.2s; }
+        .breadcrumb-item a:hover { color: var(--tech-purple); }
+
+        /* Main Card */
+        .main-card {
+            background: white;
+            border-radius: 24px;
+            border: 1px solid #e2e8f0;
+            overflow: hidden;
+        }
+
+        /* Image Display & Gallery */
+        .img-display {
+            background: radial-gradient(circle, #f8fafc 0%, #e2e8f0 100%);
+            border-radius: 20px;
+            padding: 40px;
+            position: relative;
+            cursor: zoom-in;
+        }
+
+        .transition-zoom {
+            transition: transform 0.5s ease;
+        }
+        .img-display:hover .transition-zoom {
+            transform: scale(1.08);
+        }
+
+        .thumbnail-item {
+            transition: 0.3s;
+            opacity: 0.6;
+            border: 2px solid transparent !important;
+        }
+        .thumbnail-item:hover, .thumbnail-item.active {
+            border-color: var(--tech-purple) !important;
+            opacity: 1;
+            transform: translateY(-2px);
+        }
+
+        .badge-rtx {
+            background: linear-gradient(90deg, #76b900 0%, #4d7900 100%);
+            color: white;
+            font-weight: bold;
+            padding: 6px 16px;
+            border-radius: 8px;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            z-index: 10;
+        }
+
+        /* Specs Table */
+        .spec-row {
+            display: flex;
+            padding: 12px 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+        .spec-label { width: 35%; font-weight: 600; color: #64748b; font-size: 0.9rem; }
+        .spec-value { width: 65%; color: #1e293b; font-size: 0.9rem; font-weight: 500; }
+
+        /* Benchmarks Section */
+        .bench-bar { height: 8px; border-radius: 10px; background: #e2e8f0; margin-top: 8px; overflow: hidden; }
+        .bench-fill { height: 100%; border-radius: 10px; background: var(--tech-purple); transition: 1.5s ease-in-out; }
+
+        /* Review Section */
+        .rating-summary-box {
+            background: #f1f5f9;
+            border-radius: 20px;
+            padding: 30px;
+        }
+
+        .review-card {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            border: 1px solid #e2e8f0;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+        .review-card:hover { border-color: var(--tech-blue); box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05); }
+
+        /* Buttons */
+        .btn-gradient {
+            background: linear-gradient(135deg, var(--tech-purple) 0%, var(--tech-blue) 100%);
+            color: white;
+            border: none;
+            padding: 18px;
+            font-weight: 700;
+            border-radius: 14px;
+            transition: 0.3s;
+        }
+        .btn-gradient:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 20px -5px rgba(99, 102, 241, 0.4);
+            color: white;
+        }
+
+        .sticky-sidebar { top: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container mt-5 pb-5">
+
+    <div class="main-card p-4 p-lg-5 mb-5 shadow-sm">
+        <div class="row g-5">
+            <div class="col-lg-5">
+                <div class="img-display mb-3 text-center shadow-sm border overflow-hidden rounded-4">
+                    <span class="position-absolute top-0 start-0 m-3 badge-rtx shadow-sm">RTX 4060 Ti Series</span>
+                    <img src="../IMG/pc10.png" id="mainImg" class="img-fluid transition-zoom" style="max-height: 420px;" alt="PC Gaming Render Pro">
+                </div>
+                
+                <div class="row g-2 mb-4">
+                    <div class="col-3">
+                        <div class="border rounded p-1 shadow-sm thumbnail-item active" onclick="changeImage('../IMG/pc10.png', this)">
+                            <img src="../IMG/pc10.png" class="img-fluid rounded" alt="Góc nhìn 1">
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="border rounded p-1 shadow-sm thumbnail-item" onclick="changeImage('../IMG/pc10-alt1.png', this)">
+                            <img src="https://placehold.co/400x400/f1f5f9/64748b?text=Internal+View" class="img-fluid rounded" alt="Góc nhìn 2">
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="border rounded p-1 shadow-sm thumbnail-item" onclick="changeImage('../IMG/pc10-alt2.png', this)">
+                            <img src="https://placehold.co/400x400/f1f5f9/64748b?text=Rear+Ports" class="img-fluid rounded" alt="Góc nhìn 3">
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="border rounded p-1 shadow-sm thumbnail-item" onclick="changeImage('../IMG/pc10-alt3.png', this)">
+                            <img src="https://placehold.co/400x400/f1f5f9/64748b?text=RGB+Sync" class="img-fluid rounded" alt="Góc nhìn 4">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="p-4 border rounded-4 bg-white shadow-sm">
+                    <h6 class="fw-bold mb-3"><i class="bi bi-cpu-fill me-2 text-primary"></i>Chỉ số sức mạnh</h6>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between small"><span>Gaming (2K High Settings)</span><span class="fw-bold">85 FPS</span></div>
+                        <div class="bench-bar"><div class="bench-fill" style="width: 85%"></div></div>
+                    </div>
+                    <div class="mb-0">
+                        <div class="d-flex justify-content-between small"><span>Adobe Premiere Render</span><span class="fw-bold">92/100</span></div>
+                        <div class="bench-bar"><div class="bench-fill" style="width: 92%; background: var(--tech-blue);"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="mb-2">
+                    <span class="badge bg-primary bg-opacity-10 text-white border border-primary border-opacity-25 px-3 py-2">BÁN CHẠY NHẤT</span>
+                </div>
+                <h1 class="fw-bold mb-3 display-6 text-dark">PC Gaming Render Pro</h1>
+                
+                <div class="d-flex align-items-center gap-3 mb-4">
+                    <div class="text-warning">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </div>
+                    <span class="text-muted small border-start ps-3">98 Đánh giá thực tế</span>
+                    <span class="text-success small fw-bold"><i class="bi bi-check-circle-fill me-1"></i>Sẵn hàng</span>
+                </div>
+
+                <div class="mb-4 p-3 bg-light rounded-3">
+                    <h2 class="text-primary fw-bold mb-0 display-5">18.499.000đ</h2>
+                    <p class="text-muted small mb-0 mt-1 italic text-decoration-underline">Giá cũ: 21.500.000đ (Tiết kiệm 14%)</p>
+                </div>
+
+                <div class="specs-box mb-5">
+                    <h6 class="fw-bold mb-3 text-uppercase text-secondary" style="letter-spacing: 1px;">Cấu hình chi tiết:</h6>
+                    <div class="spec-row"><div class="spec-label">Bộ vi xử lý</div><div class="spec-value">Intel Core i5-13400F (10 nhân, 16 luồng)</div></div>
+                    <div class="spec-row"><div class="spec-label">Card đồ họa</div><div class="spec-value">NVIDIA GeForce RTX 4060 Ti 8GB GDDR6 (DLSS 3)</div></div>
+                    <div class="spec-row"><div class="spec-label">Bộ nhớ RAM</div><div class="spec-value">16GB DDR5 5200MHz High Speed</div></div>
+                    <div class="spec-row"><div class="spec-label">Ổ cứng SSD</div><div class="spec-value">1TB NVMe PCIe Gen 4x4 Siêu tốc (7000MB/s)</div></div>
+                    <div class="spec-row"><div class="spec-label">Nguồn (PSU)</div><div class="spec-value">650W 80 Plus Bronze Nhật Bản</div></div>
+                    <div class="spec-row"><div class="spec-label">Vỏ Case</div><div class="spec-value">Gaming Mid-Tower 3 Fan RGB</div></div>
+                </div>
+
+                <div class="d-grid gap-3">
+                    <button class="btn btn-gradient btn-lg">
+                        <i class="bi bi-cart-plus-fill me-2"></i>MUA NGAY - GIAO HÀNG MIỄN PHÍ
+                    </button>
+                    <div class="row g-2">
+                        <div class="col-6"><button class="btn btn-outline-dark w-100 py-3 fw-bold">TRẢ GÓP 0%</button></div>
+                        <div class="col-6"><button class="btn btn-outline-dark w-100 py-3 fw-bold">TƯ VẤN ZALO</button></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-lg-8">
+            <div class="bg-white p-4 p-lg-5 rounded-4 shadow-sm">
+                <h4 class="fw-bold mb-4">Đánh giá từ người dùng</h4>
+                
+                <div class="rating-summary-box mb-5 text-center text-md-start">
+                    <div class="row align-items-center">
+                        <div class="col-md-4 border-end border-md-end">
+                            <h1 class="display-3 fw-bold text-dark mb-0">4.5</h1>
+                            <div class="text-warning mb-2 fs-5">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                            </div>
+                            <p class="text-muted small mb-0">98 nhận xét từ khách hàng</p>
+                        </div>
+                        <div class="col-md-8 ps-md-4 mt-3 mt-md-0">
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="small me-3" style="width: 50px;">5 sao</span>
+                                <div class="progress flex-grow-1" style="height: 6px;"><div class="progress-bar bg-primary" style="width: 80%"></div></div>
+                            </div>
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="small me-3" style="width: 50px;">4 sao</span>
+                                <div class="progress flex-grow-1" style="height: 6px;"><div class="progress-bar bg-primary" style="width: 15%"></div></div>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <span class="small me-3" style="width: 50px;">3 sao</span>
+                                <div class="progress flex-grow-1" style="height: 6px;"><div class="progress-bar bg-secondary" style="width: 5%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="d-flex justify-content-between mb-3">
+                        <div class="d-flex align-items-center">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; font-weight: bold;">QD</div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Quốc Duy - Video Editor</h6>
+                                <small class="text-success"><i class="bi bi-patch-check-fill me-1"></i>Đã mua hàng</small>
+                            </div>
+                        </div>
+                        <span class="text-muted small">1 tháng trước</span>
+                    </div>
+                    <p class="small text-secondary">Mình mua về chủ yếu để dựng clip 4K cho Tiktok và Youtube. Máy chạy cực mượt, thời gian render file 10 phút chỉ mất khoảng 3 phút. Card 4060 Ti có công nghệ DLSS 3 nên preview trong Premiere cực ổn định.</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="d-flex justify-content-between mb-3">
+                        <div class="d-flex align-items-center">
+                            <div class="bg-dark text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; font-weight: bold;">AT</div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Anh Tuấn</h6>
+                                <small class="text-success"><i class="bi bi-patch-check-fill me-1"></i>Đã mua hàng</small>
+                            </div>
+                        </div>
+                        <span class="text-muted small">2 tuần trước</span>
+                    </div>
+                    <p class="small text-secondary">Chơi Black Myth: Wukong ở màn hình 2K vẫn rất ổn định nhờ DLSS 3. Máy lắp đẹp, dây nhợ gọn gàng. Hài lòng với dịch vụ tư vấn của shop.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 mt-4 mt-lg-0">
+            <div class="sticky-top sticky-sidebar">
+                <div class="bg-dark text-white p-4 rounded-4 shadow-sm mb-4">
+                    <h5 class="fw-bold mb-4 text-primary"><i class="bi bi-gift me-2"></i>Quà tặng đi kèm</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-3 d-flex align-items-start small">
+                            <i class="bi bi-check2-circle text-primary me-3 mt-1"></i>
+                            <span>Bàn phím cơ Gaming Blue Switch chính hãng</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-start small">
+                            <i class="bi bi-check2-circle text-primary me-3 mt-1"></i>
+                            <span>Chuột Gaming Professional 3200 DPI</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-start small">
+                            <i class="bi bi-check2-circle text-primary me-3 mt-1"></i>
+                            <span>Lót chuột khổ lớn (80x30cm)</span>
+                        </li>
+                        <li class="d-flex align-items-start small">
+                            <i class="bi bi-check2-circle text-primary me-3 mt-1"></i>
+                            <span>Gói vệ sinh máy miễn phí trọn đời</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card border-0 shadow-sm p-4 rounded-4 bg-white">
+                    <h6 class="fw-bold mb-3 border-bottom pb-2">Cam kết dịch vụ</h6>
+                    <p class="small text-muted mb-2"><i class="bi bi-shield-check text-success me-2"></i> 100% linh kiện mới chính hãng</p>
+                    <p class="small text-muted mb-2"><i class="bi bi-arrow-left-right text-success me-2"></i> 1 đổi 1 trong 30 ngày đầu</p>
+                    <p class="small text-muted mb-0"><i class="bi bi-truck text-success me-2"></i> Lắp đặt tận nơi miễn phí</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="../JS/bootstrap.bundle.min.js"></script>
+<script>
+    // Hàm thay đổi ảnh chính khi click ảnh nhỏ
+    function changeImage(src, element) {
+        document.getElementById('mainImg').src = src;
+        
+        // Cập nhật class active cho thumbnail
+        document.querySelectorAll('.thumbnail-item').forEach(item => {
+            item.classList.remove('active');
+        });
+        element.classList.add('active');
+    }
+</script>
+</body>
+</html>

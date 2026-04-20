@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../CSS/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <title>Chi tiết sản phẩm - RTX 4080 Super Gaming</title>
+    <style>
+        body { background-color: #f8f9fa; }
+        .product-img-main {
+            max-height: 450px;
+            object-fit: contain;
+        }
+        .thumb-img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            cursor: pointer;
+            border: 2px solid transparent;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        .thumb-img:hover, .thumb-img.active {
+            border-color: #0d6efd;
+            transform: translateY(-2px);
+        }
+        .card { border: none; box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075); }
+        .sticky-top { top: 20px; z-index: 1000; }
+    </style>
+</head>
+<body>
+
+<div class="container mt-5 pb-5">
+
+    <div class="row g-4">
+        <div class="col-lg-6">
+            <div class="card p-4 h-100 shadow-sm text-center">
+                <div class="mb-4">
+                    <img src="../IMG/pc4.png" id="mainImg" class="img-fluid product-img-main" alt="RTX 4080 Super">
+                </div>
+                <div class="d-flex justify-content-center gap-2">
+                    <img src="../IMG/pc4.png" class="thumb-img active" onclick="changeImage(this)">
+                    <img src="https://placehold.co/400x400/eeeeee/333333?text=Góc+Nghiêng" class="thumb-img" onclick="changeImage(this)">
+                    <img src="https://placehold.co/400x400/eeeeee/333333?text=Linh+Kiện" class="thumb-img" onclick="changeImage(this)">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="card p-4 h-100 shadow-sm">
+                <div class="mb-2">
+                    <span class="badge bg-danger">GIẢM 21%</span>
+                    <span class="badge bg-primary ms-1">BEST SELLER</span>
+                </div>
+                <h2 class="fw-bold mb-3">RTX 4080 Super Gaming</h2>
+                
+                <div class="d-flex align-items-center mb-3">
+                    <div class="text-warning me-2">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <span class="text-muted small">(205 đánh giá) | Đã bán 1.2k</span>
+                </div>
+
+                <div class="p-3 bg-light rounded mb-4">
+                    <div class="d-flex align-items-center gap-3">
+                        <h2 class="text-primary fw-bold mb-0">49.999.000đ</h2>
+                        <span class="text-muted text-decoration-line-through">62.999.000đ</span>
+                    </div>
+                    <p class="text-success small mb-0 mt-1"><i class="bi bi-gift me-1"></i> Tặng kèm bộ phím chuột Gaming trị giá 1.5tr</p>
+                </div>
+
+                <h6 class="fw-bold mb-3">Cấu hình nổi bật:</h6>
+                <div class="table-responsive mb-4">
+                    <table class="table table-sm table-borderless">
+                        <tbody>
+                            <tr><td class="text-muted" width="30%">CPU</td><td class="fw-bold">Intel Core i7-14700K</td></tr>
+                            <tr><td class="text-muted">VGA</td><td class="fw-bold text-danger">RTX 4080 Super 16GB</td></tr>
+                            <tr><td class="text-muted">RAM</td><td class="fw-bold">32GB DDR5 6000MHz</td></tr>
+                            <tr><td class="text-muted">SSD</td><td class="fw-bold">2TB NVMe Gen4</td></tr>
+                            <tr><td class="text-muted">Tản nhiệt</td><td class="fw-bold">AIO 360mm RGB</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="d-grid gap-2 mt-auto">
+                    <button class="btn btn-primary btn-lg fw-bold py-3 shadow-sm">
+                        <i class="bi bi-cart-plus me-2"></i>THÊM VÀO GIỎ HÀNG
+                    </button>
+                    <button class="btn btn-outline-dark fw-bold">TRẢ GÓP 0% QUA THẺ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-5 g-4">
+        <div class="col-lg-8">
+            <div class="card p-4 shadow-sm mb-4">
+                <h4 class="fw-bold mb-4 border-start border-4 border-primary ps-3">Mô tả sản phẩm</h4>
+                <p><strong>RTX 4080 Super Gaming</strong> là lựa chọn hoàn hảo cho game thủ muốn trải nghiệm độ phân giải 4K với mức giá hợp lý hơn so với RTX 4090 nhưng vẫn sở hữu công nghệ mạnh mẽ nhất.</p>
+
+                <h5 class="fw-bold mt-4">Hiệu năng vượt trội</h5>
+                <p class="text-muted">Sử dụng kiến trúc Ada Lovelace mới nhất, RTX 4080 Super không chỉ mạnh mẽ hơn về phần cứng mà còn tối ưu tuyệt vời với DLSS 3.5, giúp tăng khung hình lên gấp 2-3 lần trong các tựa game nặng như Cyberpunk 2077 hay Black Myth: Wukong.</p>
+                
+                <div class="bg-light p-3 rounded mt-4 border-start border-4 border-success">
+                    <h6 class="fw-bold"><i class="bi bi-shield-check me-2"></i>Chế độ hậu mãi:</h6>
+                    <ul class="small mb-0">
+                        <li>Bảo hành chính hãng 36 tháng cho toàn bộ linh kiện.</li>
+                        <li>Hỗ trợ lắp đặt và cài đặt phần mềm miễn phí tại nhà.</li>
+                        <li>Vệ sinh máy miễn phí định kỳ 6 tháng/lần trong năm đầu.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card p-4 shadow-sm">
+                <h4 class="fw-bold mb-4">Khách hàng nhận xét</h4>
+                <div class="d-flex mb-4 p-3 bg-light rounded">
+                    <img src="https://ui-avatars.com/api/?name=Quốc+Bảo&background=random" class="rounded-circle me-3" width="50" height="50">
+                    <div>
+                        <h6 class="fw-bold mb-1">Quốc Bảo <span class="badge bg-success ms-2 fw-normal" style="font-size: 0.7rem;">Đã mua hàng</span></h6>
+                        <div class="text-warning small mb-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <p class="mb-0 small">Máy chạy rất êm, tản nhiệt nước AIO 360 làm việc cực tốt. Render video 4K nhanh gấp đôi dàn máy cũ của mình.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card p-4 shadow-sm sticky-top">
+                <h5 class="fw-bold mb-3">Thông tin bảo hành</h5>
+                <div class="d-flex align-items-center mb-3">
+                    <i class="bi bi-patch-check-fill text-primary fs-4 me-3"></i>
+                    <div>
+                        <p class="mb-0 fw-bold small">Chính hãng 100%</p>
+                        <p class="mb-0 text-muted small">Hoàn tiền 200% nếu phát hiện hàng giả</p>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center mb-3">
+                    <i class="bi bi-truck text-primary fs-4 me-3"></i>
+                    <div>
+                        <p class="mb-0 fw-bold small">Giao hàng toàn quốc</p>
+                        <p class="mb-0 text-muted small">Miễn phí nội thành TP.HCM</p>
+                    </div>
+                </div>
+                <hr>
+                <h6 class="fw-bold small mb-3 text-uppercase">Quà tặng kèm:</h6>
+                <div class="p-3 bg-warning bg-opacity-10 border border-warning border-opacity-25 rounded">
+                    <ul class="list-unstyled mb-0 small">
+                        <li class="mb-2"><i class="bi bi-gift me-2 text-warning"></i>Chuột Logitech G102</li>
+                        <li class="mb-2"><i class="bi bi-gift me-2 text-warning"></i>Bàn phím cơ K68 RGB</li>
+                        <li><i class="bi bi-gift me-2 text-warning"></i>Lót chuột cỡ lớn</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function changeImage(element) {
+        document.getElementById('mainImg').src = element.src;
+        document.querySelectorAll('.thumb-img').forEach(img => img.classList.remove('active'));
+        element.classList.add('active');
+    }
+</script>
+<script src="../JS/bootstrap.bundle.min.js"></script>
+</body>
+</html>

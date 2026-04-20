@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../CSS/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <title>Office i5 Ultra - Giải pháp văn phòng chuyên nghiệp</title>
+    <style>
+        body { background-color: #f4f7f6; color: #444; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .product-card-main { border: none; border-radius: 20px; overflow: hidden; }
+        .img-container { background: #fff; border-radius: 20px; padding: 30px; }
+        .product-img-main { max-height: 350px; object-fit: contain; }
+        
+        .thumb-img {
+            width: 65px; height: 65px; object-fit: cover;
+            cursor: pointer; border: 1px solid #eee;
+            border-radius: 12px; transition: 0.2s;
+        }
+        .thumb-img.active { border: 2px solid #198754; transform: scale(1.05); }
+
+        .price-tag { color: #0d6efd; font-size: 2rem; font-weight: 800; }
+        .feature-item { 
+            background: #fff; padding: 15px; border-radius: 15px; 
+            border: 1px solid #edf2f7; transition: 0.3s;
+        }
+        .feature-item:hover { border-color: #0d6efd; transform: translateY(-3px); }
+        .btn-office { background-color: #198754; color: white; border: none; padding: 15px; border-radius: 10px; font-weight: bold; }
+        .btn-office:hover { background-color: #146c43; color: white; }
+    </style>
+</head>
+<body>
+
+<div class="container mt-5 pb-5">
+
+    <div class="row g-4">
+        <div class="col-lg-5">
+            <div class="img-container shadow-sm text-center">
+                <img src="../IMG/pc6.png" id="mainImg" class="img-fluid product-img-main mb-4" alt="Office i5 Ultra">
+                <div class="d-flex justify-content-center gap-2">
+                    <img src="../IMG/pc6.png" class="thumb-img active" onclick="changeImage(this)">
+                    <img src="https://placehold.co/400x400/ffffff/198754?text=Góc+Nghiêng" class="thumb-img" onclick="changeImage(this)">
+                    <img src="https://placehold.co/400x400/ffffff/198754?text=Cổng+Kết+Nối" class="thumb-img" onclick="changeImage(this)">
+                </div>
+            </div>
+            
+            <div class="mt-4 d-flex gap-3">
+                <div class="flex-fill bg-white p-3 rounded-4 shadow-sm text-center">
+                    <i class="bi bi-wind text-info fs-3"></i>
+                    <p class="small mb-0 mt-1">Vận hành êm ái</p>
+                </div>
+                <div class="flex-fill bg-white p-3 rounded-4 shadow-sm text-center">
+                    <i class="bi bi-lightning-charge text-warning fs-3"></i>
+                    <p class="small mb-0 mt-1">Tiết kiệm điện</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-7">
+            <div class="card product-card-main p-4 shadow-sm">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                    <div>
+                        <span class="badge bg-success mb-2 px-3 py-2">SẢN PHẨM KHUYÊN DÙNG</span>
+                        <h1 class="fw-bold h2">Máy tính Văn phòng Office i5 Ultra</h1>
+                    </div>
+                    <div class="text-end">
+                        <div class="text-warning small">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                        <span class="text-muted small">234 đánh giá</span>
+                    </div>
+                </div>
+
+                <p class="text-muted">Mã sản phẩm: <strong>OFF-I5-14400-ULTRA</strong></p>
+                
+                <div class="py-3 mb-4 border-top border-bottom">
+                    <span class="price-tag">8.299.000đ</span>
+                    <span class="text-muted text-decoration-line-through ms-3">10.500.000đ</span>
+                    <span class="badge bg-danger ms-2">-21%</span>
+                </div>
+
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <div class="feature-item d-flex align-items-center">
+                            <i class="bi bi-cpu fs-4 text-primary me-3"></i>
+                            <div>
+                                <small class="text-muted d-block">Vi xử lý</small>
+                                <strong>Core i5-14400 (10 nhân)</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="feature-item d-flex align-items-center">
+                            <i class="bi bi-memory fs-4 text-primary me-3"></i>
+                            <div>
+                                <small class="text-muted d-block">Bộ nhớ RAM</small>
+                                <strong>16GB DDR4 Dual Channel</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="feature-item d-flex align-items-center">
+                            <i class="bi bi-ssd-card fs-4 text-primary me-3"></i>
+                            <div>
+                                <small class="text-muted d-block">Lưu trữ</small>
+                                <strong>512GB SSD NVMe Gen4</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="feature-item d-flex align-items-center">
+                            <i class="bi bi-wifi fs-4 text-primary me-3"></i>
+                            <div>
+                                <small class="text-muted d-block">Kết nối</small>
+                                <strong>WiFi 6 + Bluetooth 5.0</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex gap-3">
+                    <button class="btn btn-office flex-grow-1 fs-5 shadow-sm">
+                        <i class="bi bi-bag-check me-2"></i>ĐẶT MUA NGAY
+                    </button>
+                    <button class="btn btn-outline-primary px-4">
+                        <i class="bi bi-chat-dots fs-5"></i>
+                    </button>
+                </div>
+
+                <div class="mt-4 d-flex align-items-center p-3 bg-light rounded-3">
+                    <i class="bi bi-truck text-success fs-4 me-3"></i>
+                    <span class="small">Giao hàng miễn phí nội thành & Hỗ trợ lắp đặt tận nơi trong 2h.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-lg-8">
+            <h4 class="fw-bold mb-4">Tại sao nên chọn Office i5 Ultra?</h4>
+            <div class="card p-4 shadow-sm border-0 mb-4">
+                <h5><i class="bi bi-speedometer2 text-success me-2"></i>Tốc độ xử lý ấn tượng</h5>
+                <p>Với CPU Intel Core i5-14400 mới nhất, máy có khả năng xử lý mượt mà mọi tác vụ văn phòng từ cơ bản đến nâng cao. Bạn có thể mở đồng thời 50-60 tab Chrome, xử lý file Excel hàng trăm nghìn dòng mà không gặp hiện tượng treo máy.</p>
+                
+                <h5 class="mt-4"><i class="bi bi-box-seam text-success me-2"></i>Thiết kế nhỏ gọn, sang trọng</h5>
+                <p>Vỏ Case Mini Tower giúp tiết kiệm không gian bàn làm việc, phù hợp với mọi không gian văn phòng hiện đại. Hệ thống tản nhiệt được tối ưu để máy hoạt động cực kỳ yên tĩnh, không làm phiền sự tập trung của bạn.</p>
+                
+            </div>
+        </div>
+        
+        <div class="col-lg-4">
+            <div class="card p-4 shadow-sm border-0">
+                <h5 class="fw-bold mb-3">Dịch vụ đi kèm</h5>
+                <div class="list-group list-group-flush">
+                    <div class="list-group-item px-0 border-0 mb-2">
+                        <i class="bi bi-shield-check text-success me-2"></i>Bảo hành tận nơi 24 tháng
+                    </div>
+                    <div class="list-group-item px-0 border-0 mb-2">
+                        <i class="bi bi-headset text-success me-2"></i>Hỗ trợ kỹ thuật từ xa 24/7
+                    </div>
+                    <div class="list-group-item px-0 border-0 mb-2">
+                        <i class="bi bi-arrow-repeat text-success me-2"></i>Lỗi là đổi mới trong 30 ngày
+                    </div>
+                    <div class="list-group-item px-0 border-0">
+                        <i class="bi bi-file-earmark-code text-success me-2"></i>Cài đặt sẵn phần mềm văn phòng
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function changeImage(element) {
+        document.getElementById('mainImg').src = element.src;
+        document.querySelectorAll('.thumb-img').forEach(img => img.classList.remove('active'));
+        element.classList.add('active');
+    }
+</script>
+<script src="../JS/bootstrap.bundle.min.js"></script>
+</body>
+</html>

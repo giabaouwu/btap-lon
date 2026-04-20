@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../CSS/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <title>Chi tiết sản phẩm - Gaming PC RTX 4090 Ultra</title>
+    <style>
+        .product-img-main {
+            max-height: 450px;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+        .thumb-img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            cursor: pointer;
+            border: 2px solid transparent;
+            border-radius: 8px;
+        }
+        .thumb-img:hover, .thumb-img.active {
+            border-color: #0d6efd;
+        }
+        .gaming-font { color: #0d6efd; }
+    </style>
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+    <div class="row g-4 mb-5">
+        <div class="col-lg-6">
+            <div class="card border-0 shadow-sm p-4 h-100 bg-white text-center">
+                <img src="../IMG/pc1.png" id="mainImg" class="img-fluid product-img-main mb-4" alt="Gaming PC RTX 4090">
+                <div class="d-flex justify-content-center gap-2">
+                    <img src="../IMG/pc1.png" class="thumb-img active" onclick="changeImage(this)">
+                    <img src="https://placehold.co/400x400/000/fff?text=RGB+Side" class="thumb-img" onclick="changeImage(this)">
+                    <img src="https://placehold.co/400x400/222/fff?text=Back+View" class="thumb-img" onclick="changeImage(this)">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="card border-0 shadow-sm p-4 h-100">
+                <div class="mb-2">
+                    <span class="badge bg-danger">HOT SALE</span>
+                    <span class="badge bg-dark ms-1">RTX 40 Series</span>
+                </div>
+                <h2 class="fw-bold mb-3">Gaming PC RTX 4090 Ultra</h2>
+                
+                <div class="d-flex align-items-center mb-4">
+                    <h2 class="fw-bold text-primary mb-0 me-3">34.499.000đ</h2>
+                    <span class="text-muted text-decoration-line-through">45.999.000đ</span>
+                </div>
+
+                <div class="table-responsive mb-4">
+                    <table class="table table-sm table-borderless">
+                        <tbody>
+                            <tr><td class="text-muted" width="30%">Vi xử lý</td><td class="fw-bold">Intel Core i9-14900K</td></tr>
+                            <tr><td class="text-muted">Đồ họa</td><td class="fw-bold text-danger">NVIDIA RTX 4090 24GB</td></tr>
+                            <tr><td class="text-muted">Bộ nhớ</td><td class="fw-bold">64GB DDR5 6000MHz</td></tr>
+                            <tr><td class="text-muted">Lưu trữ</td><td class="fw-bold">2TB SSD NVMe Gen4</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="d-grid gap-2 mt-auto">
+                    <button class="btn btn-primary btn-lg fw-bold py-3 shadow">
+                        <i class="bi bi-cart-plus me-2"></i>MUA NGAY - TRẢ GÓP 0%
+                    </button>
+                    <div class="row g-2 mt-2">
+                        <div class="col-6">
+                            <div class="p-2 border rounded text-center small bg-light">
+                                <i class="bi bi-truck d-block mb-1"></i> Giao nhanh 2h
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="p-2 border rounded text-center small bg-light">
+                                <i class="bi bi-gear d-block mb-1"></i> Lắp đặt free
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-lg-7">
+            <div class="card border-0 shadow-sm p-4 mb-4">
+                <h4 class="fw-bold mb-4 border-start border-4 border-primary ps-3">Mô tả sản phẩm</h4>
+                <p><strong>Gaming PC RTX 4090 Ultra</strong> là đỉnh cao của công nghệ máy tính chơi game hiện nay. Với sự kết hợp giữa "quái vật" đồ họa RTX 4090 và CPU Intel Core i9 thế hệ 14 mới nhất, hệ thống này sẵn sàng nghiền nát mọi tựa game AAA ở độ phân giải 4K với mức thiết lập đồ họa cao nhất.</p>
+
+                <div class="my-4">
+                    <h5 class="fw-bold"><i class="bi bi-cpu-fill me-2 text-primary"></i>Hiệu năng không giới hạn</h5>
+                    <p class="text-muted">Nhờ công nghệ DLSS 3 và Ray Tracing thế hệ thứ 3, bạn sẽ được trải nghiệm thế giới game sống động như đời thực. Khả năng đa nhiệm vượt trội với 64GB RAM DDR5 giúp bạn vừa chơi game, vừa livestream và render video cùng lúc mà không hề giật lag.</p>
+                </div>
+
+                <div class="bg-light p-3 rounded border-start border-4 border-primary">
+                    <h5 class="fw-bold small text-uppercase text-primary"><i class="bi bi-shield-check me-2"></i>Cam kết từ cửa hàng:</h5>
+                    <ul class="small mb-0">
+                        <li>Linh kiện chính hãng 100%, mới nguyên seal.</li>
+                        <li>Bảo hành tận nơi trong vòng 24h tại nội thành.</li>
+                        <li>Cài đặt sẵn Windows bản quyền và các phần mềm hỗ trợ.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h4 class="fw-bold mb-4">Khách hàng nói gì về sản phẩm này?</h4>
+            <div class="d-flex align-items-center mb-4 p-4 bg-white rounded shadow-sm">
+                <div class="text-center px-4 border-end">
+                    <h1 class="display-3 fw-bold text-primary mb-0">4.8</h1>
+                    <div class="text-warning">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <small class="text-muted">127 đánh giá</small>
+                </div>
+                <div class="px-4 w-100">
+                    <div class="d-flex align-items-center mb-1">
+                        <span class="small me-2" style="width: 50px">5 sao</span>
+                        <div class="progress flex-grow-1" style="height: 8px;"><div class="progress-bar bg-warning" style="width: 85%"></div></div>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <span class="small me-2" style="width: 50px">4 sao</span>
+                        <div class="progress flex-grow-1" style="height: 8px;"><div class="progress-bar bg-warning" style="width: 10%"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="comment-list mt-4">
+                <div class="d-flex mb-4 p-3 bg-white rounded shadow-sm">
+                    <img src="https://ui-avatars.com/api/?name=Thanh+Tùng&background=0d6efd&color=fff" class="rounded-circle shadow-sm" width="50" height="50">
+                    <div class="ms-3 w-100">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <h6 class="fw-bold mb-0">Thanh Tùng <span class="badge bg-success ms-2 fw-normal" style="font-size: 0.7rem;">Đã mua hàng</span></h6>
+                            <small class="text-muted">20/03/2026</small>
+                        </div>
+                        <p class="text-dark mb-0 mt-2 small">Máy quá khủng, chơi Black Myth Wukong 4K mượt không tì vết. Shop lắp đặt rất gọn gàng và tận tâm!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-5">
+            <div class="card border-0 shadow-sm p-4 sticky-top" style="top: 20px;">
+                <h5 class="fw-bold mb-3">Viết nhận xét của bạn</h5>
+                <div class="mb-3 text-warning fs-4 text-center border-bottom pb-3">
+                    <i class="bi bi-star cursor-pointer"></i><i class="bi bi-star cursor-pointer"></i><i class="bi bi-star cursor-pointer"></i><i class="bi bi-star cursor-pointer"></i><i class="bi bi-star cursor-pointer"></i>
+                </div>
+                <textarea class="form-control mb-3" rows="4" placeholder="Cảm nhận của bạn về hiệu năng..."></textarea>
+                <button class="btn btn-primary w-100 fw-bold py-2 shadow-sm">GỬI ĐÁNH GIÁ NGAY</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function changeImage(element) {
+        document.getElementById('mainImg').src = element.src;
+        document.querySelectorAll('.thumb-img').forEach(img => img.classList.remove('active'));
+        element.classList.add('active');
+    }
+</script>
+<script src="../JS/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <title>RTX 4070 Ti Gaming PC - Hi năng mạnh mẽ</title>
+    <style>
+        body { background-color: #f8f9fa; color: #333; }
+        .product-img-main {
+            max-height: 400px;
+            object-fit: contain;
+            transition: transform 0.5s ease;
+        }
+        .product-img-main:hover { transform: scale(1.05); }
+        .thumb-img {
+            width: 70px;
+            height: 70px;
+            object-fit: cover;
+            cursor: pointer;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+        .thumb-img:hover, .thumb-img.active {
+            border-color: #0d6efd;
+            box-shadow: 0 0 10px rgba(13,110,253,0.2);
+        }
+        .card { border: none; border-radius: 15px; }
+        .btn-buy-now { background: linear-gradient(45deg, #0d6efd, #00d4ff); border: none; }
+        .specs-icon-box { background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 15px; }
+    </style>
+</head>
+<body>
+
+<div class="container mt-5 pb-5">
+    <div class="row g-4">
+        <div class="col-lg-6">
+            <div class="card p-4 shadow-sm text-center h-100">
+                <div class="mb-4">
+                    <img src="../IMG/pc5.png" id="mainImg" class="img-fluid product-img-main" alt="RTX 4070 Ti PC">
+                </div>
+                <div class="d-flex justify-content-center gap-3">
+                    <img src="../IMG/pc5.png" class="thumb-img active" onclick="changeImage(this)">
+                    <img src="https://placehold.co/400x400/f8f9fa/0d6efd?text=Top+View" class="thumb-img" onclick="changeImage(this)">
+                    <img src="https://placehold.co/400x400/f8f9fa/0d6efd?text=Inside" class="thumb-img" onclick="changeImage(this)">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="card p-4 shadow-sm h-100">
+                <div class="mb-2">
+                    <span class="badge bg-primary px-3 py-2">Sẵn hàng</span>
+                    <span class="badge bg-info text-dark px-3 py-2 ms-1"><i class="bi bi-fire me-1"></i>Bán chạy</span>
+                </div>
+                <h1 class="fw-bold h2 mb-3">RTX 4070 Ti Gaming PC (Core i5-14600K / 32GB RAM)</h1>
+                
+                <div class="d-flex align-items-center mb-4">
+                    <div class="text-warning fs-5 me-2">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </div>
+                    <span class="text-muted">(156 lượt đánh giá)</span>
+                </div>
+
+                <div class="mb-4">
+                    <h2 class="text-danger fw-bold display-6 mb-0">28.999.000đ</h2>
+                    <p class="text-muted small">* Giá đã bao gồm VAT và miễn phí lắp đặt tận nơi</p>
+                </div>
+
+                <div class="row g-3 mb-4 text-center">
+                    <div class="col-4">
+                        <div class="specs-icon-box shadow-sm">
+                            <i class="bi bi-cpu fs-3 text-primary"></i>
+                            <p class="small mb-0 mt-1 fw-bold">i5-14600K</p>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="specs-icon-box shadow-sm">
+                            <i class="bi bi-gpu-card fs-3 text-primary"></i>
+                            <p class="small mb-0 mt-1 fw-bold">RTX 4070 Ti</p>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="specs-icon-box shadow-sm">
+                            <i class="bi bi-hdd-network fs-3 text-primary"></i>
+                            <p class="small mb-0 mt-1 fw-bold">1TB NVMe</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-grid gap-2">
+                    <button class="btn btn-primary btn-lg py-3 fw-bold btn-buy-now shadow">
+                        <i class="bi bi-cart-plus me-2"></i>MUA NGAY
+                    </button>
+                    <button class="btn btn-outline-secondary py-2">
+                        <i class="bi bi-telephone-outbound me-2"></i>Tư vấn qua Zalo
+                    </button>
+                </div>
+
+                <div class="mt-4 p-3 rounded-3" style="background-color: #eef5ff;">
+                    <h6 class="fw-bold mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Chính sách ưu đãi:</h6>
+                    <ul class="small mb-0 ps-3 text-muted">
+                        <li>Bảo hành 1 đổi 1 trong 15 ngày đầu tiên.</li>
+                        <li>Tặng gói bảo trì, vệ sinh PC miễn phí trọn đời.</li>
+                        <li>Hỗ trợ trả góp qua CCCD hoặc thẻ tín dụng.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-lg-8">
+            <div class="card shadow-sm p-4 mb-4">
+                <h4 class="fw-bold mb-4">Mô tả sản phẩm</h4>
+                <p>Bộ PC Gaming RTX 4070 Ti là sự kết hợp hoàn hảo giữa vi xử lý Intel Core i5-14600K thế hệ mới nhất và card đồ họa mạnh mẽ NVIDIA GeForce RTX 4070 Ti. Đây là bộ máy chuyên dụng cho game thủ muốn đạt mức 144+ FPS ở độ phân giải 2K với mọi tựa game AAA hiện nay.</p>
+                
+                <h5 class="fw-bold mt-4">Điểm nổi bật về hiệu năng:</h5>
+                <ul class="text-muted">
+                    <li><strong>i5-14600K:</strong> 14 nhân, 20 luồng cho khả năng xử lý đa nhiệm vượt trội, livestream mượt mà.</li>
+                    <li><strong>RTX 4070 Ti:</strong> Công nghệ DLSS 3 và Frame Generation giúp tăng tốc khung hình cực ấn tượng.</li>
+                    <li><strong>32GB RAM DDR5:</strong> Tốc độ bus cao, không còn hiện tượng giật lag khi mở nhiều tab ứng dụng.</li>
+                </ul>
+            </div>
+
+            <div class="card shadow-sm p-4 text-center bg-dark text-white">
+                <h5 class="mb-0">Bạn cần tư vấn nâng cấp linh kiện?</h5>
+                <p class="small opacity-75">Liên hệ hotline 1900-xxxx để được hỗ trợ 24/7</p>
+                <button class="btn btn-outline-light px-4">Gửi yêu cầu nâng cấp</button>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card shadow-sm p-4 sticky-top" style="top: 20px;">
+                <h5 class="fw-bold mb-3 border-bottom pb-2">Thông số kỹ thuật</h5>
+                <table class="table table-sm small">
+                    <tbody>
+                        <tr><td class="text-muted">Bo mạch chủ</td><td>B760M Gaming Plus Wifi</td></tr>
+                        <tr><td class="text-muted">Nguồn</td><td>750W 80 Plus Bronze</td></tr>
+                        <tr><td class="text-muted">Vỏ máy</td><td>Xigmatek Gaming ATX (3 Fan)</td></tr>
+                        <tr><td class="text-muted">Hệ điều hành</td><td>Windows 11 Pro (Trial)</td></tr>
+                        <tr><td class="text-muted">Kết nối</td><td>Wifi 6E & Bluetooth 5.3</td></tr>
+                    </tbody>
+                </table>
+                <div class="alert alert-warning py-2 small mt-3 border-0">
+                    <i class="bi bi-info-circle me-2"></i>Ảnh minh họa linh kiện có thể thay đổi theo từng đợt hàng nhưng vẫn đảm bảo đúng hiệu năng.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function changeImage(element) {
+        document.getElementById('mainImg').src = element.src;
+        document.querySelectorAll('.thumb-img').forEach(img => img.classList.remove('active'));
+        element.classList.add('active');
+    }
+</script>
+<script src="../JS/bootstrap.bundle.min.js"></script>
+</body>
+</html>

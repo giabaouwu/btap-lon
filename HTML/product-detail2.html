@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../CSS/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <title>Chi tiết sản phẩm - Office Pro i7-13700</title>
+    <style>
+        .product-img-main {
+            max-height: 450px;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+        .product-img-main:hover {
+            transform: scale(1.05);
+        }
+        .thumb-img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            cursor: pointer;
+            border: 2px solid transparent;
+            border-radius: 8px;
+            transition: 0.2s;
+        }
+        .thumb-img:hover, .thumb-img.active {
+            border-color: #198754;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+    <div class="row g-4 mb-5">
+        <div class="col-lg-6">
+            <div class="card border-0 shadow-sm p-4 h-100 bg-white">
+                <div class="text-center mb-4">
+                    <img src="../IMG/pc2.png" id="mainImg" class="img-fluid product-img-main" alt="Office Pro i7-13700">
+                </div>
+                <div class="d-flex justify-content-center gap-2">
+                    <img src="../IMG/pc2.png" class="thumb-img active" onclick="changeImage(this)">
+                    <img src="https://placehold.co/400x400?text=Góc+Nghiêng" class="thumb-img" onclick="changeImage(this)">
+                    <img src="https://placehold.co/400x400?text=Cổng+Kết+Nối" class="thumb-img" onclick="changeImage(this)">
+                    <img src="https://placehold.co/400x400?text=Linh+Kiện" class="thumb-img" onclick="changeImage(this)">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="card border-0 shadow-sm p-4 h-100">
+                <div class="mb-2">
+                    <span class="badge bg-success small"><i class="bi bi-check-circle-fill me-1"></i> Còn hàng</span>
+                    <span class="badge bg-primary small ms-1">Bán chạy nhất tháng</span>
+                </div>
+                <h2 class="fw-bold mb-1">Office Pro i7-13700</h2>
+                <p class="text-muted mb-4">Giải pháp tối ưu cho làm việc đa nhiệm và quản lý doanh nghiệp.</p>
+                
+                <div class="display-5 fw-bold text-primary mb-2">10.399.000đ</div>
+                <p class="text-muted small text-decoration-line-through">12.500.000đ (-17%)</p>
+
+                <div class="p-3 bg-light rounded-3 my-4">
+                    <div class="row text-center g-2">
+                        <div class="col-4 border-end">
+                            <div class="fw-bold small text-uppercase">CPU</div>
+                            <div class="small">i7-13700</div>
+                        </div>
+                        <div class="col-4 border-end">
+                            <div class="fw-bold small text-uppercase">RAM</div>
+                            <div class="small">16GB DDR4</div>
+                        </div>
+                        <div class="col-4">
+                            <div class="fw-bold small text-uppercase">SSD</div>
+                            <div class="small">512GB NVMe</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-grid gap-2">
+                    <button class="btn btn-success btn-lg fw-bold py-3 shadow-sm">
+                        <i class="bi bi-cart-plus me-2"></i>THÊM VÀO GIỎ HÀNG
+                    </button>
+                    <button class="btn btn-outline-dark fw-bold py-2">LIÊN HỆ TƯ VẤN DOANH NGHIỆP</button>
+                </div>
+                
+                <div class="mt-4 border-top pt-3">
+                    <div class="d-flex align-items-center mb-2 small"><i class="bi bi-truck me-2 text-success"></i>Giao hàng nhanh trong 2h tại TP.HCM</div>
+                    <div class="d-flex align-items-center small"><i class="bi bi-shield-lock me-2 text-success"></i>Bảo hành chính hãng 12 tháng</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-lg-8">
+            <div class="card border-0 shadow-sm p-4 mb-4">
+                <h4 class="fw-bold mb-4 border-start border-4 border-success ps-3">Mô tả sản phẩm</h4>
+                <p><strong>Office Pro i7-13700</strong>là giải pháp máy tính văn phòng tối ưu, được thiết kế để mang lại hiệu suất làm việc bền bỉ và ổn định. Với trái tim là vi xử lý Intel Core i7 thế hệ 13, máy dễ dàng xử lý các tác vụ đa nhiệm phức tạp, từ bảng tính Excel khổng lồ đến các phần mềm quản lý doanh nghiệp chuyên dụng.</p>
+                
+                <div class="text-center my-4">
+                    
+                </div>
+
+                <div class="my-4">
+                    <h5 class="fw-bold"><i class="bi bi-briefcase-fill me-2 text-success"></i>Tối ưu cho công việc chuyên nghiệp</h5>
+                    <p class="text-muted">Không còn nỗi lo giật lag khi mở hàng chục tab trình duyệt hay xử lý dữ liệu nặng. RAM 16GB DDR4 cùng ổ cứng SSD NVMe tốc độ cao giúp máy khởi động Windows và ứng dụng chỉ trong vài giây, giúp bạn tiết kiệm thời gian và nâng cao năng suất lao động.</p>
+                </div>
+
+                <div class="bg-light p-3 rounded border-start border-4 border-success">
+                    <h5 class="fw-bold small text-uppercase text-success"><i class="bi bi-shield-check me-2"></i>Chính sách dành cho doanh nghiệp:</h5>
+                    <ul class="small mb-0">
+                        <li>Hỗ trợ xuất hóa đơn VAT đầy đủ, nhanh chóng.</li>
+                        <li>Bảo hành 1 đổi 1 linh kiện trong vòng 12 tháng đầu.</li>
+                        <li>Hỗ trợ kỹ thuật từ xa qua UltraView/TeamView miễn phí trọn đời.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h4 class="fw-bold mb-4">Khách hàng nói gì về sản phẩm này?</h4>
+            <div class="d-flex align-items-center mb-4 p-4 bg-white rounded shadow-sm border">
+                <div class="text-center px-4 border-end">
+                    <h1 class="display-3 fw-bold text-success mb-0">4.9</h1>
+                    <div class="text-warning">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <small class="text-muted">89 đánh giá</small>
+                </div>
+                <div class="px-4 w-100">
+                    <div class="d-flex align-items-center mb-1">
+                        <span class="small me-2" style="width: 50px">5 sao</span>
+                        <div class="progress flex-grow-1" style="height: 8px;"><div class="progress-bar bg-success" style="width: 92%"></div></div>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <span class="small me-2" style="width: 50px">4 sao</span>
+                        <div class="progress flex-grow-1" style="height: 8px;"><div class="progress-bar bg-success" style="width: 8%"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="comment-list mt-4">
+                <div class="d-flex mb-4 p-3 bg-white rounded shadow-sm border-bottom">
+                    <img src="https://ui-avatars.com/api/?name=Nguyên+An&background=random" class="rounded-circle shadow-sm" width="50" height="50">
+                    <div class="ms-3 w-100">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <h6 class="fw-bold mb-0">Nguyên An <span class="badge bg-success ms-2 fw-normal" style="font-size: 0.7rem;">Đã mua hàng</span></h6>
+                            <small class="text-muted">22/03/2026</small>
+                        </div>
+                        <p class="text-dark mb-0 mt-2">Máy chạy rất êm, hầu như không nghe thấy tiếng quạt...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card border-0 shadow-sm p-4 sticky-top" style="top: 20px;">
+                <h5 class="fw-bold mb-3 text-success">Gửi nhận xét của bạn</h5>
+                <p class="small text-muted">Chia sẻ trải nghiệm của bạn về độ ổn định và dịch vụ.</p>
+                <div class="mb-3 text-warning fs-4 text-center border-bottom pb-3">
+                    <i class="bi bi-star cursor-pointer"></i><i class="bi bi-star cursor-pointer"></i><i class="bi bi-star cursor-pointer"></i><i class="bi bi-star cursor-pointer"></i><i class="bi bi-star cursor-pointer"></i>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label small fw-bold">Nội dung đánh giá</label>
+                    <textarea class="form-control" rows="4" placeholder="Viết cảm nhận của bạn..."></textarea>
+                </div>
+                <button class="btn btn-success w-100 fw-bold py-2 shadow-sm">
+                    GỬI ĐÁNH GIÁ CỦA TÔI
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Hàm đổi ảnh chính khi click vào ảnh nhỏ
+    function changeImage(element) {
+        document.getElementById('mainImg').src = element.src;
+        // Xóa class active ở tất cả ảnh nhỏ
+        document.querySelectorAll('.thumb-img').forEach(img => img.classList.remove('active'));
+        // Thêm class active cho ảnh được chọn
+        element.classList.add('active');
+    }
+</script>
+<script src="../JS/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../CSS/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <title>Xeon Workstation W-3400 | AI & Rendering Powerhouse</title>
+    <style>
+        :root {
+            --primary-color: #0d6efd;
+            --dark-bg: #212529;
+            --light-bg: #f0f2f5;
+        }
+
+        body { background-color: var(--light-bg); color: #1a1a1b; font-family: 'Segoe UI', Roboto, sans-serif; }
+        
+        /* Breadcrumb Custom */
+        .breadcrumb-item a { color: #495057; text-decoration: none; transition: 0.2s; }
+        .breadcrumb-item a:hover { color: var(--primary-color); }
+
+        /* Main Container */
+        .workstation-container { 
+            background: white; 
+            border-radius: 24px; 
+            border: 1px solid #dee2e6;
+            overflow: hidden;
+        }
+
+        /* Image Section */
+        .img-viewer { 
+            background: radial-gradient(circle, #ffffff 0%, #f8f9fa 100%);
+            border-radius: 20px; 
+            padding: 40px;
+            transition: 0.3s;
+        }
+        .product-img { 
+            max-height: 450px; 
+            filter: drop-shadow(0 15px 30px rgba(0,0,0,0.1));
+            transition: transform 0.5s ease;
+        }
+        .product-img:hover { transform: scale(1.02); }
+
+        /* Price & Title */
+        .workstation-title { font-weight: 800; letter-spacing: -0.5px; color: #212529; }
+        .price-premium { color: var(--primary-color); font-size: 2.8rem; font-weight: 900; }
+        
+        /* Spec Cards */
+        .spec-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+        .spec-card { 
+            background: #ffffff; 
+            border: 1px solid #e9ecef; 
+            border-radius: 12px; 
+            padding: 15px;
+            transition: all 0.3s ease;
+        }
+        .spec-card:hover { 
+            border-color: var(--primary-color); 
+            box-shadow: 0 5px 15px rgba(13,110,253,0.1);
+            transform: translateY(-2px);
+        }
+        .spec-card i { font-size: 1.5rem; color: var(--dark-bg); margin-bottom: 8px; display: block; }
+
+        /* Review Section Custom */
+        .review-card { 
+            border-left: 4px solid var(--primary-color); 
+            background: #fff; 
+            margin-bottom: 25px;
+            transition: 0.3s;
+        }
+        .avatar-circle { 
+            width: 45px; 
+            height: 45px; 
+            background: var(--dark-bg); 
+            color: white; 
+            border-radius: 50%; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            font-weight: bold;
+        }
+
+        /* Buttons */
+        .btn-enterprise { 
+            background: var(--dark-bg); 
+            color: white; 
+            padding: 18px; 
+            border-radius: 12px; 
+            font-weight: bold; 
+            border: none; 
+            transition: 0.3s; 
+        }
+        .btn-enterprise:hover { 
+            background: #000; 
+            transform: translateY(-2px); 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            color: white;
+        }
+
+        .sticky-sidebar { top: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container mt-5 pb-5">
+
+    <div class="workstation-container shadow-sm p-4 p-lg-5 mb-5">
+        <div class="row g-5">
+            <div class="col-lg-5">
+                <div class="img-viewer text-center mb-4">
+                    <img src="../IMG/pc8.png" class="img-fluid product-img" alt="Xeon Workstation">
+                </div>
+                <div class="row g-2 mb-4 justify-content-center">
+                    <div class="col-3"><img src="../IMG/pc8.png" class="img-fluid border rounded p-1 opacity-75 shadow-sm" style="cursor: pointer;"></div>
+                    <div class="col-3 d-flex align-items-center justify-content-center border rounded bg-light" style="cursor: pointer;">
+                        <i class="bi bi-play-circle fs-3 text-secondary"></i>
+                    </div>
+                </div>
+                <div class="p-3 bg-dark text-white rounded-4 shadow-lg d-flex align-items-center justify-content-between">
+                    <div>
+                        <p class="small mb-0 opacity-75 text-uppercase" style="font-size: 0.7rem; letter-spacing: 1px;">Kỹ thuật viên riêng</p>
+                        <h6 class="mb-0 fw-bold">Priority Support 24/7</h6>
+                    </div>
+                    <i class="bi bi-headset fs-2 text-info"></i>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <span class="badge bg-dark px-3 py-2">DOANH NGHIỆP</span>
+                    <span class="text-success small fw-bold"><i class="bi bi-shield-fill-check me-1"></i>ECC Memory Registered</span>
+                </div>
+                
+                <h1 class="workstation-title mb-3">Xeon Workstation W-3400 Professional</h1>
+                <p class="text-muted mb-4 fs-5">Giải pháp tối thượng cho Deep Learning, Render 8K và tính toán khoa học phức tạp.</p>
+
+                <div class="mb-5">
+                    <h3 class="price-premium mb-0">89.999.000đ</h3>
+                    <p class="text-muted small"><i class="bi bi-info-circle me-1"></i>Giá đã bao gồm VAT. Bảo hành 1 đổi 1 trong 36 tháng.</p>
+                </div>
+
+                <div class="spec-grid mb-5">
+                    <div class="spec-card">
+                        <i class="bi bi-cpu-fill"></i>
+                        <small class="text-muted d-block">Vi xử lý (CPU)</small>
+                        <strong class="small">Intel Xeon W-3400 (56 Cores)</strong>
+                    </div>
+                    <div class="spec-card">
+                        <i class="bi bi-gpu-card"></i>
+                        <small class="text-muted d-block">Đồ họa (GPU)</small>
+                        <strong class="small">NVIDIA RTX A6000 48GB</strong>
+                    </div>
+                    <div class="spec-card">
+                        <i class="bi bi-memory"></i>
+                        <small class="text-muted d-block">Bộ nhớ (RAM)</small>
+                        <strong class="small">64GB DDR5 ECC 4800MHz</strong>
+                    </div>
+                    <div class="spec-card">
+                        <i class="bi bi-database-fill-check"></i>
+                        <small class="text-muted d-block">Lưu trữ (SSD)</small>
+                        <strong class="small">2TB NVMe Gen4 Enterprise</strong>
+                    </div>
+                </div>
+
+                <div class="d-grid gap-3">
+                    <button class="btn btn-enterprise btn-lg">
+                        <i class="bi bi-briefcase me-2"></i>LIÊN HỆ TƯ VẤN DOANH NGHIỆP
+                    </button>
+                    <div class="row g-2">
+                        <div class="col-md-6">
+                            <button class="btn btn-outline-dark w-100 py-3 fw-bold">XEM BENCHMARK</button>
+                        </div>
+                        <div class="col-md-6">
+                            <button class="btn btn-outline-primary w-100 py-3 fw-bold">YÊU CẦU BÁO GIÁ</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-lg-8">
+            <div class="bg-white p-4 p-lg-5 rounded-4 shadow-sm mb-4">
+                <h4 class="fw-bold mb-4 border-bottom pb-3">Chi tiết sức mạnh</h4>
+                <p class="text-secondary">Hệ thống được thiết kế dựa trên nền tảng Chipset W790 mới nhất, hỗ trợ tới 112 làn PCIe Gen 5, cho phép nâng cấp nhiều card đồ họa cùng lúc mà không bị nghẽn băng thông.</p>
+                
+                <div class="row my-4 g-3">
+                    <div class="col-md-6">
+                        <div class="p-3 bg-light rounded-3 border-start border-4 border-primary">
+                            <h6 class="fw-bold mb-1">Khử lỗi dữ liệu ECC</h6>
+                            <p class="small text-muted mb-0">Tự động sửa lỗi bộ nhớ, ngăn ngừa crash máy khi đang làm việc dài ngày.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="p-3 bg-light rounded-3 border-start border-4 border-info">
+                            <h6 class="fw-bold mb-1">Thiết kế 24/7</h6>
+                            <p class="small text-muted mb-0">Linh kiện đạt chuẩn Server, bền bỉ dưới cường độ làm việc cao nhất.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-4 p-lg-5 rounded-4 shadow-sm">
+                <h4 class="fw-bold mb-4 border-bottom pb-3">Đánh giá từ khách hàng</h4>
+                
+                <div class="row g-4 mb-5 align-items-center bg-light p-4 rounded-4">
+                    <div class="col-md-4 text-center border-end-md">
+                        <h1 class="display-4 fw-bold text-primary mb-0">4.9</h1>
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="text-muted small">67 đánh giá thực tế</p>
+                    </div>
+                    <div class="col-md-8 ps-md-4">
+                        <div class="d-flex align-items-center mb-2">
+                            <span class="small me-3" style="width: 50px;">5 sao</span>
+                            <div class="progress flex-grow-1" style="height: 6px;">
+                                <div class="progress-bar bg-primary" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <span class="small me-3" style="width: 50px;">4 sao</span>
+                            <div class="progress flex-grow-1" style="height: 6px;">
+                                <div class="progress-bar bg-primary" style="width: 5%"></div>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <span class="small me-3" style="width: 50px;">3 sao</span>
+                            <div class="progress flex-grow-1" style="height: 6px;">
+                                <div class="progress-bar bg-secondary" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-list">
+                    <div class="review-card p-4 rounded-4 shadow-sm">
+                        <div class="d-flex justify-content-between mb-3">
+                            <div class="d-flex align-items-center">
+                                <div class="avatar-circle me-3 bg-primary">TS</div>
+                                <div>
+                                    <h6 class="mb-0 fw-bold small">Tiến sĩ Nguyễn Văn A - Lab AI</h6>
+                                    <small class="text-success"><i class="bi bi-patch-check-fill me-1"></i>Đã mua hàng</small>
+                                </div>
+                            </div>
+                            <span class="text-muted small">15/05/2026</span>
+                        </div>
+                        <p class="small text-muted mb-3">Hệ thống chạy cực kỳ ổn định. Chúng tôi đã treo máy render liên tục trong 2 tuần nhưng nhiệt độ vẫn duy trì ở mức lý tưởng. Dòng Xeon W-3400 thực sự khác biệt.</p>
+                    </div>
+
+                    <div class="review-card p-4 rounded-4 shadow-sm">
+                        <div class="d-flex justify-content-between mb-3">
+                            <div class="d-flex align-items-center">
+                                <div class="avatar-circle me-3 bg-dark">KT</div>
+                                <div>
+                                    <h6 class="mb-0 fw-bold small">Công ty Kiến trúc X</h6>
+                                    <small class="text-success"><i class="bi bi-patch-check-fill me-1"></i>Khách hàng doanh nghiệp</small>
+                                </div>
+                            </div>
+                            <span class="text-muted small">10/05/2026</span>
+                        </div>
+                        <p class="small text-muted mb-0">Máy cấu hình mạnh, card A6000 giúp xử lý file 3D nặng cực mượt. Nhân viên hỗ trợ lắp đặt tận nơi rất chuyên nghiệp.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card border-0 shadow-sm p-4 sticky-top sticky-sidebar rounded-4">
+                <h5 class="fw-bold mb-4"><i class="bi bi-stars me-2 text-primary"></i>Dịch vụ đặc quyền</h5>
+                
+                <div class="mb-4">
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="bi bi-shield-check fs-4 text-primary me-3"></i>
+                        <h6 class="mb-0 fw-bold">Bảo hành 5 năm</h6>
+                    </div>
+                    <p class="small text-muted ms-5">Cam kết hỗ trợ linh kiện thay thế chính hãng trong suốt thời gian sử dụng.</p>
+                </div>
+
+                <div class="mb-4">
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="bi bi-truck fs-4 text-primary me-3"></i>
+                        <h6 class="mb-0 fw-bold">Lắp đặt tận nơi</h6>
+                        <span class="badge bg-danger ms-2 small" style="font-size: 0.6rem;">FREE</span>
+                    </div>
+                    <p class="small text-muted ms-5">Hỗ trợ setup hệ thống, cài đặt phần mềm chuyên dụng tận văn phòng.</p>
+                </div>
+
+                <div class="mb-4">
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="bi bi-cpu fs-4 text-primary me-3"></i>
+                        <h6 class="mb-0 fw-bold">Upgrade trọn đời</h6>
+                    </div>
+                    <p class="small text-muted ms-5">Thu cũ đổi mới linh kiện với giá ưu đãi cho khách hàng cũ.</p>
+                </div>
+
+                <hr class="my-4">
+                
+                <div class="text-center p-3 rounded-4 border border-primary border-dashed" style="border-style: dashed;">
+                    <p class="small mb-1">Cần cấu hình tùy chỉnh?</p>
+                    <a href="#" class="text-decoration-none fw-bold">Chat với chuyên gia ngay</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

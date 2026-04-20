@@ -1,0 +1,1503 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechPC Shop - Máy tính chuyên nghiệp</title>
+    <meta name="description" content="Máy tính gaming, văn phòng, workstation chính hãng. Giao hàng nhanh, bảo hành uy tín.">
+    <link href="../CSS/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar (GIỐNG PRODUCTS.HTML) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-pc-display-horizontal me-2"></i>
+                <span class="brand-text">TechPC</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="index.html"><i class="bi bi-house me-1"></i>Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html"><i class="bi bi-boxes me-1"></i>Sản phẩm</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html"><i class="bi bi-newspaper me-1"></i>Tin tức</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html"><i class="bi bi-info-circle me-1"></i>Về chúng tôi</a></li>
+                    <li class="nav-item position-relative">
+                        <a class="nav-link position-relative" href="cart.html">
+                            <i class="bi bi-cart3 me-1"></i>Giỏ hàng 
+                            <span class="badge bg-danger rounded-pill position-absolute top-0 start-100 translate-middle" id="cartCount">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" id="navLoginItem">
+                        <a class="nav-link" href="login.html"><i class="bi bi-person me-1"></i>Đăng nhập</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-gradient bg-primary text-white py-5 mb-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-3 fw-bold mb-4 animate-fade-in">Nâng tầm hiệu suất<br><span class="text-warning">cho công việc</span> của bạn</h1>
+                    <p class="lead fs-4 mb-4 opacity-90">PC Gaming đỉnh cao • Workstation chuyên nghiệp • Office tối ưu giá trị</p>
+                    <div class="row g-3 mb-5">
+                        <div class="col-md-4">
+                            <div class="d-flex align-items-center">
+                                <div class="bg-white bg-opacity-20 rounded-circle p-3 me-3">
+                                    <i class="bi bi-people fs-3"></i>
+                                </div>
+                                <div>
+                                    <div class="h4 fw-bold">500+</div>
+                                    <small>Khách hàng</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="d-flex align-items-center">
+                                <div class="bg-white bg-opacity-20 rounded-circle p-3 me-3">
+                                    <i class="bi bi-shield-check fs-3"></i>
+                                </div>
+                                <div>
+                                    <div class="h4 fw-bold">36</div>
+                                    <small>Tháng bảo hành</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="d-flex align-items-center">
+                                <div class="bg-white bg-opacity-20 rounded-circle p-3 me-3">
+                                    <i class="bi bi-truck fs-3"></i>
+                                </div>
+                                <div>
+                                    <div class="h4 fw-bold">Miễn phí</div>
+                                    <small>Giao hàng</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="products.html" class="btn btn-warning btn-lg px-5 py-3 fw-bold shadow-lg">
+                            <i class="bi bi-fire me-2"></i>Mua ngay
+                        </a>
+                        <a href="products.html" class="btn btn-outline-light btn-lg px-5 py-3">
+                            <i class="bi bi-collection me-2"></i>Xem sản phẩm
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="../IMG/hero-pc.png" alt="PC Gaming RTX 4090" class="img-fluid hero-img animate-float" style="max-height: 500px;">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Deals Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">🔥 Ưu đãi HOT hôm nay</h2>
+                <p class="lead text-muted mb-0">Giảm đến <span class="text-danger fw-bold">30%</span> - Số lượng có hạn!</p>
+            </div>
+            <div class="row g-4">
+                <!-- Product 1 - Gaming Sale -->
+                    <div class="col-xl-3 col-lg-4 col-md-6 product-item" data-category="gaming sale">
+            <div class="card h-100 border-0 shadow-lg hover-lift product-card">
+                <div class="position-relative overflow-hidden">
+                    <img src="../IMG/pc1.png" class="card-img-top cursor-pointer" style="height: 280px; object-fit: cover; cursor: pointer;" 
+                        alt="Gaming PC RTX 4090 Ultra" data-bs-toggle="modal" data-bs-target="#productModal1">
+                    
+                    <div class="position-absolute top-2 end-2">
+                        <button class="btn btn-sm btn-warning wishlist-btn" data-product="1" title="Thêm vào yêu thích">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-body p-4">
+                    <a class="text-decoration-none text-dark">
+                        <h6 class="fw-bold mb-2 text-truncate" title="Gaming PC RTX 4090 Ultra">Gaming PC RTX 4090 Ultra</h6>
+                    </a>
+                    <p class="text-muted small mb-3">i9-14900K | RTX 4090 24GB | 64GB DDR5 | 2TB NVMe</p>
+                    
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                            <span class="h5 fw-bold text-primary">34.499.000đ</span>
+                            <small class="text-decoration-line-through text-muted ms-2">45.999.000đ</small>
+                        </div>
+                        <div class="text-warning">
+                            <i class="bi bi-star-fill fs-6"></i>
+                            <i class="bi bi-star-fill fs-6"></i>
+                            <i class="bi bi-star-fill fs-6"></i>
+                            <i class="bi bi-star-fill fs-6"></i>
+                            <i class="bi bi-star-half fs-6"></i>
+                            <span class="ms-1 small">(127)</span>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-primary w-100 fw-bold add-to-cart fs-6 py-2" 
+                                data-product='{"id":1,"name":"Gaming PC RTX 4090 Ultra","price":34499000,"img":"../IMG/product1.jpg","category":"gaming"}'>
+                            <i class="bi bi-cart-plus me-1"></i>Thêm giỏ
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="productModal1" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content border-0 shadow">
+                    <div class="modal-header border-0">
+                        <h5 class="modal-title fw-bold">Xem nhanh sản phẩm</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-4">
+                        <div class="row">
+                            <div class="col-md-6 text-center">
+                                <img src="../IMG/pc1.png" class="img-fluid rounded shadow-sm mb-3" alt="Gaming PC">
+                            </div>
+                            <div class="col-md-6">
+                                <a href="product-detail.html?id=1" class="text-decoration-none">
+                                    <h3 class="fw-bold text-primary mb-0">Gaming PC RTX 4090 Ultra</h3>
+                                    <p class="small text-muted mb-3">Xem chi tiết đầy đủ & đánh giá <i class="bi bi-arrow-right-short"></i></p>
+                                </a>
+                                <h4 class="text-danger fw-bold">34.499.000đ</h4>
+                                <hr>
+                                <div class="mt-3">
+                                    <h6 class="fw-bold">Cấu hình vắn tắt:</h6>
+                                    <ul class="list-unstyled small">
+                                        <li><i class="bi bi-cpu me-2"></i>Intel Core i9-14900K</li>
+                                        <li><i class="bi bi-gpu-card me-2"></i>RTX 4090 24GB</li>
+                                    </ul>
+                                </div>
+                                <div class="d-grid gap-2 mt-4">
+                                    <button class="btn btn-primary fw-bold">Thêm vào giỏ hàng</button>
+                                    <a href="product-detail.html?id=1" class="btn btn-outline-secondary fw-bold">Xem đánh giá & Bình luận</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+            <!-- Product 2 - Office NEW -->
+            <div class="col-xl-3 col-lg-4 col-md-6 product-item" data-category="office">
+                <div class="card h-100 border-0 shadow-lg hover-lift product-card">
+                    <div class="position-relative overflow-hidden">
+                        <img src="../IMG/pc2.png" class="card-img-top" style="height: 280px; object-fit: cover; cursor: pointer;" 
+                        alt="Office Pro i7-13700"data-bs-toggle="modal" data-bs-target="#productDetailModal2">
+                    </div>
+                    <div class="card-body p-4">
+                        <h6 class="fw-bold mb-2 text-truncate" title="Office Pro i7-13700">Office Pro i7-13700</h6>
+                        <p class="text-muted small mb-3">i7-13700 | 16GB DDR4 | 512GB SSD | Win11 Pro</p>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="h5 fw-bold text-primary">10.399.000đ</span>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <span class="ms-1 small">(89)</span>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-primary w-100 fw-bold add-to-cart fs-6 py-2" 
+                                    data-product='{"id":2,"name":"Office Pro i7-13700","price":10399000,"img":"../IMG/product2.jpg","category":"office"}'>
+                                <i class="bi bi-cart-plus me-1"></i>Thêm giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Chi tiet san pham-->
+            <div class="modal fade" id="productDetailModal2" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-centered">
+                    <div class="modal-content border-0 shadow-lg">
+                        <div class="modal-header border-0">
+                        <h5 class="modal-title fw-bold">Chi tiết sản phẩm</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-4">
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <img src="../IMG/pc2.png" class="img-fluid rounded shadow-sm" alt="Office Pro">
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <a href="../HTML/product-detail2.html" class="text-decoration-none">
+                                <h2 class="fw-bold text-primary">Office Pro i7-13700</h2>
+                                <h4 class="text-danger fw-bold mb-3">10.399.000đ</h4>
+                                </a>
+                                <div class="bg-light p-3 rounded mb-3">
+                                    <h6 class="fw-bold text-dark"><i class="bi bi-cpu me-2"></i>Cấu hình chi tiết:</h6>
+                                    <ul class="small mb-0 list-unstyled">
+                                        <li><strong>CPU:</strong> Intel Core i7-13700 (Lên đến 5.2GHz)</li>
+                                        <li><strong>RAM:</strong> 16GB DDR4 Bus 3200MHz</li>
+                                        <li><strong>Ổ cứng:</strong> SSD 512GB NVMe Gen4</li>
+                                        <li><strong>Hệ điều hành:</strong> Windows 11 Pro bản quyền</li>
+                                    </ul>
+                                </div>
+                                
+                                <p class="text-muted small">
+                                    Dòng máy tính văn phòng chuyên nghiệp với thiết kế tối giản, vận hành cực kỳ êm ái. 
+                                    Hiệu năng mạnh mẽ giúp xử lý nhanh chóng các file Excel nặng, thiết kế 2D và đa nhiệm nhiều ứng dụng cùng lúc.
+                                </p>
+
+                                <div class="d-grid mt-4">
+                                    <button class="btn btn-primary btn-lg fw-bold">
+                                        <i class="bi bi-cart-plus me-2"></i>Thêm vào giỏ hàng
+                                    </button>
+                                    <a href="../HTML/product-detail2.html" class="btn btn-outline-secondary fw-bold mt-2">Xem đánh giá & Bình luận</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+            <!-- Product 3 - Workstation BEST -->
+            <div class="col-xl-3 col-lg-4 col-md-6 product-item" data-category="workstation">
+                <div class="card h-100 border-0 shadow-lg hover-lift product-card">
+                    <div class="position-relative overflow-hidden">
+                        <img src="../IMG/pc3.png" class="card-img-top" style="height: 280px; object-fit: cover; cursor: pointer;" 
+                        alt="Workstation 5995WX"data-bs-toggle="modal" data-bs-target="#productDetailModal3">
+                    </div>
+                    <div class="card-body p-4">
+                        <h6 class="fw-bold mb-2 text-truncate" title="Workstation Threadripper">Workstation 5995WX</h6>
+                        <p class="text-muted small mb-3">TR 5995WX | 128GB DDR4 | RTX 6000 Ada | 4TB</p>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="h5 fw-bold text-primary">169.999.000đ</span>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-half fs-6"></i>
+                                <span class="ms-1 small">(45)</span>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-primary w-100 fw-bold add-to-cart fs-6 py-2" 
+                                    data-product='{"id":3,"name":"Workstation Threadripper","price":169999000,"img":"../IMG/product3.jpg","category":"workstation"}'>
+                                <i class="bi bi-cart-plus me-1"></i>Thêm giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Chi tiet san pham-->
+            <div class="modal fade" id="productDetailModal3" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-centered">
+                    <div class="modal-content border-0 shadow-lg">
+                        <div class="modal-header bg-dark text-white">
+                            <h5 class="modal-title fw-bold"><i class="bi bi-cpu-fill me-2"></i>Cấu Hình Workstation Cao Cấp</h5>
+                            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body p-4">
+                            <div class="row">
+                                <div class="col-md-5">
+                                    <img src="../IMG/pc3.png" class="img-fluid rounded shadow-sm mb-3" alt="Workstation 5995WX">
+                                    <div class="p-3 bg-light rounded">
+                                        <p class="small mb-1"><strong>Tình trạng:</strong> <span class="text-success">Còn hàng</span></p>
+                                        <p class="small mb-1"><strong>Giao hàng:</strong> Miễn phí toàn quốc</p>
+                                        <p class="small mb-0"><strong>Hỗ trợ:</strong> Lắp đặt tận nơi</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-7">
+                                     <a href="../HTML/product-detail3.html" class="text-decoration-none">
+                                    <h2 class="fw-bold text-primary">Workstation 5995WX</h2>
+                                    <h3 class="text-danger fw-bold mb-4">169.999.000đ</h3>
+                                    </a>
+                                    <div class="mb-4">
+                                        <h6 class="fw-bold text-uppercase small text-muted mb-3">Thông số kỹ thuật cực khủng:</h6>
+                                        <table class="table table-sm border">
+                                            <tbody class="small">
+                                                <tr>
+                                                    <td class="bg-light fw-bold" style="width: 35%;">CPU</td>
+                                                    <td>AMD Ryzen Threadripper PRO 5995WX (64 nhân, 128 luồng)</td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="bg-light fw-bold">RAM</td>
+                                                    <td>128GB DDR4 ECC Registered (Nâng cấp tối đa 2TB)</td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="bg-light fw-bold">VGA</td>
+                                                    <td>NVIDIA RTX 6000 Ada Generation 48GB GDDR6</td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="bg-light fw-bold">Lưu trữ</td>
+                                                    <td>4TB SSD NVMe Gen4 Enterprise</td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="bg-light fw-bold">Nguồn</td>
+                                                    <td>1600W 80 Plus Titanium</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <h6 class="fw-bold small text-muted mb-2">Đặc điểm nổi bật:</h6>
+                                        <p class="text-muted small" style="line-height: 1.6;">
+                                            Đây là cỗ máy chuyên dụng cho đồ họa 3D phức tạp, render phim 8K, mô phỏng khoa học và đào tạo AI. 
+                                            Với hệ thống tản nhiệt nước chuyên dụng, máy đảm bảo hiệu suất tối đa 24/7 mà vẫn hoạt động ổn định.
+                                        </p>
+                                    </div>
+
+                                    <div class="d-grid mt-4">
+                                        <button class="btn btn-dark btn-lg fw-bold">
+                                            <i class="bi bi-cart-plus me-2"></i>Đặt hàng ngay
+                                        </button>
+                                         <a href="../HTML/product-detail3.html" class="btn btn-outline-secondary fw-bold mt-2">Xem đánh giá & Bình luận</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 4 - Workstation BEST -->
+            <div class="col-xl-3 col-lg-4 col-md-6 product-item" data-category="gaming sale">
+                <div class="card h-100 border-0 shadow-lg hover-lift product-card">
+                    
+                    <div class="position-relative overflow-hidden">
+                        <img src="../IMG/pc4.png" class="card-img-top" style="height: 280px; object-fit: cover; cursor: pointer;" 
+                            alt="RTX 4080 Super Gaming" 
+                            data-bs-toggle="modal" data-bs-target="#productDetailModal4">
+                    </div>
+
+                    <div class="card-body p-4 d-flex flex-column">
+                        <div class="flex-grow-1">
+                            <h6 class="fw-bold mb-2 text-wrap" title="RTX 4080 Super Gaming">RTX 4080 Super Gaming</h6>
+                            <p class="text-muted small mb-3">i7-14700K | RTX 4080 Super | 32GB DDR5 | 2TB</p>
+                        </div>
+                        
+                        <div class="mt-auto">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div>
+                                    <span class="h5 fw-bold text-primary d-block mb-0">49.999.000đ</span>
+                                    <small class="text-decoration-line-through text-muted">62.999.000đ</small>
+                                </div>
+                            <div class="text-warning">
+                                            <i class="bi bi-star-fill fs-6"></i>
+                                            <i class="bi bi-star-fill fs-6"></i>
+                                            <i class="bi bi-star-fill fs-6"></i>
+                                            <i class="bi bi-star-fill fs-6"></i>
+                                            <i class="bi bi-star-fill fs-6"></i>
+                                            <span class="ms-1 small">(205)</span>
+                                        </div>
+                            </div>
+
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-primary w-100 fw-bold add-to-cart fs-6 py-2" 
+                                        data-product='{"id":4,"name":"RTX 4080 Super Gaming","price":49999000,"img":"../IMG/product4.jpg","category":"gaming"}'>
+                                    <i class="bi bi-cart-plus me-1"></i>Thêm giỏ
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Chi tiet san pham-->
+            <div class="modal fade" id="productDetailModal4" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-centered">
+                    <div class="modal-content border-0 shadow-lg">
+                        <div class="modal-header border-0 pb-0">
+                            <div class="badge bg-danger p-2 px-3 fw-bold">GIẢM GIÁ SỐC</div>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body p-4">
+                            <div class="row">
+                                <div class="col-md-5">
+                                    <img src="../IMG/pc4.png" class="img-fluid rounded shadow-sm mb-3" alt="RTX 4080 Super Gaming">
+                                    <div class="p-3 bg-warning bg-opacity-10 border border-warning rounded">
+                                        <h6 class="fw-bold mb-1 small text-warning-emphasis"><i class="bi bi-gift me-2"></i>Quà tặng kèm:</h6>
+                                        <ul class="small mb-0 ps-3">
+                                            <li>Chuột Gaming Logitech G102</li>
+                                            <li>Lót chuột cỡ lớn (80x30cm)</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-7">
+                                     <a href="../HTML/product-detail4.html" class="text-decoration-none">
+                                    <h2 class="fw-bold text-dark">RTX 4080 Super Gaming</h2>
+                                    </a>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <h3 class="text-primary fw-bold mb-0">49.999.000đ</h3>
+                                        <span class="text-muted text-decoration-line-through ms-3">62.999.000đ</span>
+                                        <span class="badge bg-danger ms-2">-21%</span>
+                                    </div>
+                                    
+                                    <div class="mb-4">
+                                        <h6 class="fw-bold border-bottom pb-2">Cấu hình chi tiết:</h6>
+                                        <table class="table table-hover table-sm mt-2">
+                                            <tbody class="small">
+                                                <tr>
+                                                    <td><strong>CPU</strong></td>
+                                                    <td>Intel Core i7-14700K (20 nhân, 28 luồng)</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>VGA</strong></td>
+                                                    <td>NVIDIA GeForce RTX 4080 Super 16GB GDDR6X</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>RAM</strong></td>
+                                                    <td>32GB DDR5 6000MHz (RGB Dual Channel)</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>Ổ cứng</strong></td>
+                                                    <td>2TB NVMe SSD Gen4 (Read 7000MB/s)</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><strong>Tản nhiệt</strong></td>
+                                                    <td>Tản nhiệt nước AIO 360mm RGB</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <h6 class="fw-bold small mb-2">Thông tin thêm:</h6>
+                                        <p class="text-muted small">
+                                            Chiến mượt mọi tựa game AAA ở độ phân giải 4K với công nghệ DLSS 3.5 và Ray Tracing. 
+                                            Hệ thống đèn LED RGB có thể tùy chỉnh qua phần mềm, linh kiện cao cấp đảm bảo độ bền vượt trội.
+                                        </p>
+                                    </div>
+
+                                    <div class="d-flex gap-2">
+                                        <button class="btn btn-outline-primary fw-bold flex-grow-1">
+                                            <i class="bi bi-chat-dots me-2"></i>Tư vấn trả góp
+                                        </button>
+                                        <button class="btn btn-primary fw-bold flex-grow-1">
+                                            <i class="bi bi-cart-plus me-2"></i>Thêm vào giỏ
+                                        </button>
+                                         <a href="../HTML/product-detail4.html" class="btn btn-outline-secondary fw-bold mt-2">Xem đánh giá & Bình luận</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 5 - Gaming -->
+            <div class="col-xl-3 col-lg-4 col-md-6 product-item" data-category="gaming">
+                <div class="card h-100 border-0 shadow-lg hover-lift product-card">
+                    <div class="position-relative overflow-hidden">
+                        <img src="../IMG/pc5.png" class="card-img-top" style="height: 280px; object-fit: cover; cursor: pointer;" alt="RTX 4070 Ti Gaming PC"
+                        data-bs-toggle="modal" data-bs-target="#productDetailModal5">
+                    </div>
+                    <div class="card-body p-4">
+                        <h6 class="fw-bold mb-2 text-truncate" title="RTX 4070 Ti Gaming PC">RTX 4070 Ti Gaming PC</h6>
+                        <p class="text-muted small mb-3">i5-14600K | RTX 4070 Ti | 32GB DDR5 | 1TB NVMe</p>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="h5 fw-bold text-primary">28.999.000đ</span>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-half fs-6"></i>
+                                <span class="ms-1 small">(156)</span>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-primary w-100 fw-bold add-to-cart fs-6 py-2" 
+                                    data-product='{"id":5,"name":"RTX 4070 Ti Gaming PC","price":28999000,"img":"../IMG/product1.jpg","category":"gaming"}'>
+                                <i class="bi bi-cart-plus me-1"></i>Thêm giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Chi tiet san pham-->
+            <div class="modal fade" id="productDetailModal5" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-centered">
+                    <div class="modal-content border-0 shadow-lg">
+                        <div class="modal-header border-0 pb-0">
+                            <h5 class="modal-title fw-bold text-primary"><i class="bi bi-controller me-2"></i>PC Gaming Hi-End</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body p-4">
+                            <div class="row align-items-center">
+                                <div class="col-md-5 text-center">
+                                    <img src="../IMG/pc5.png" class="img-fluid rounded mb-3" alt="RTX 4070 Ti PC" style="max-height: 350px;">
+                                    <div class="alert alert-primary p-2 small mb-0">
+                                        <i class="bi bi-truck me-2"></i>Miễn phí giao hàng & lắp đặt
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-7">
+                                    <a href="../HTML/product-detail5.html" class="text-decoration-none">
+                                    <h2 class="fw-bold mb-1">RTX 4070 Ti Gaming PC</h2>
+                                    </a>
+                                    <div class="mb-3">
+                                        <span class="badge bg-success">Bảo hành 36 tháng</span>
+                                        <span class="badge bg-warning text-dark ms-1">Mới 100%</span>
+                                    </div>
+                                    <h3 class="text-danger fw-bold mb-4">28.999.000đ</h3>
+                                    
+                                    <div class="bg-light p-3 rounded mb-4">
+                                        <h6 class="fw-bold small mb-3 text-uppercase"><i class="bi bi-motherboard me-2"></i>Cấu hình chi tiết:</h6>
+                                        <table class="table table-sm table-borderless table-striped">
+                                            <tr><td><strong>CPU:</strong></td><td>Intel Core i5-14600K</td></tr>
+                                            <tr><td><strong>VGA:</strong></td><td>NVIDIA GeForce RTX 4070 Ti 12GB</td></tr>
+                                            <tr><td><strong>RAM:</strong></td><td>32GB DDR5 5600MHz (RGB Dual)</td></tr>
+                                            <tr><td><strong>SSD:</strong></td><td>1TB NVMe PCIe Gen4 High Speed</td></tr>
+                                            <tr><td><strong>PSU:</strong></td><td>750W 80 Plus Bronze</td></tr>
+                                        </table>
+                                    </div>
+
+                                    <p class="text-muted small mb-4">
+                                        Cấu hình "quốc dân" cho anh em game thủ muốn trải nghiệm mọi tựa game AAA ở mức thiết lập Ultra 2K. 
+                                        Phù hợp cả cho công việc dựng hình 3D nhẹ và Edit video 4K mượt mà.
+                                    </p>
+
+                                    <div class="d-grid mt-4">
+                                        <button class="btn btn-primary btn-lg fw-bold">
+                                            <i class="bi bi-cart-plus me-2"></i>Thêm vào giỏ hàng ngay
+                                        </button>
+                                         <a href="../HTML/product-detail5.html" class="btn btn-outline-secondary fw-bold mt-2">Xem đánh giá & Bình luận</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 6 - Office -->
+            <div class="col-xl-3 col-lg-4 col-md-6 product-item" data-category="office">
+                <div class="card h-100 border-0 shadow-lg hover-lift product-card">
+                    <div class="position-relative overflow-hidden">
+                        <img src="../IMG/pc6.png" class="card-img-top" style="height: 280px; object-fit: cover; cursor: pointer;" alt="RTX 4070 Ti Gaming PC"
+                        data-bs-toggle="modal" data-bs-target="#productDetailModal6">
+                    </div>
+                    <div class="card-body p-4">
+                        <h6 class="fw-bold mb-2 text-truncate" title="Office i5 Ultra">Office i5 Ultra</h6>
+                        <p class="text-muted small mb-3">i5-14400 | 16GB DDR4 | 512GB SSD | WiFi 6</p>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="h5 fw-bold text-primary">8.299.000đ</span>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <span class="ms-1 small">(234)</span>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-primary w-100 fw-bold add-to-cart fs-6 py-2" 
+                                    data-product='{"id":6,"name":"Office i5 Ultra","price":8299000,"img":"../IMG/product2.jpg","category":"office"}'>
+                                <i class="bi bi-cart-plus me-1"></i>Thêm giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Chi tiet san pham-->
+            <div class="modal fade" id="productDetailModal6" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-centered">
+                    <div class="modal-content border-0 shadow-lg">
+                        <div class="modal-header border-0 pb-0">
+                            <h5 class="modal-title fw-bold text-success"><i class="bi bi-briefcase me-2"></i>Máy tính Văn phòng</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body p-4">
+                            <div class="row align-items-center">
+                                <div class="col-md-5 text-center">
+                                    <img src="../IMG/pc6.png" class="img-fluid rounded mb-3" alt="Office i5 Ultra" style="max-height: 300px;">
+                                    <div class="badge bg-success bg-opacity-10 text-white p-2 w-100">
+                                        <i class="bi bi-shield-check me-2"></i>Bảo hành 24 tháng
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-7">
+                                     <a href="../HTML/product-detail6.html" class="text-decoration-none">
+                                    <h2 class="fw-bold mb-1">Office i5 Ultra</h2>
+                                    <h4 class="text-primary fw-bold mb-4">8.299.000đ</h4>
+                                    </a>
+                                    <div class="bg-light p-3 rounded mb-4">
+                                        <h6 class="fw-bold small mb-3"><i class="bi bi-cpu me-2"></i>Thông số kỹ thuật:</h6>
+                                        <table class="table table-sm table-borderless mb-0">
+                                            <tbody class="small">
+                                                <tr><td class="text-muted">Bộ vi xử lý:</td><td>Intel Core i5-14400</td></tr>
+                                                <tr><td class="text-muted">Bộ nhớ RAM:</td><td>16GB DDR4 3200MHz</td></tr>
+                                                <tr><td class="text-muted">Ổ cứng SSD:</td><td>512GB NVMe Siêu tốc</td></tr>
+                                                <tr><td class="text-muted">Kết nối:</td><td>WiFi 6 & Bluetooth 5.0</td></tr>
+                                                <tr><td class="text-muted">Vỏ Case:</td><td>Mini Tower sang trọng</td></tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <p class="text-muted small">
+                                        Lựa chọn tối ưu cho công việc kế toán, văn phòng và học tập. Máy khởi động Windows chỉ trong 5 giây, xử lý mượt mà các file Excel nặng và đa nhiệm nhiều ứng dụng cùng lúc mà không lo giật lag.
+                                    </p>
+
+                                    <div class="d-grid mt-4">
+                                        <button class="btn btn-primary btn-lg fw-bold">
+                                            <i class="bi bi-cart-plus me-2"></i>Thêm vào giỏ hàng
+                                        </button>
+                                           <a href="../HTML/product-detail6.html" class="btn btn-outline-secondary fw-bold mt-2">Xem đánh giá & Bình luận</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 7 - Gaming -->
+            <div class="col-xl-3 col-lg-4 col-md-6 product-item" data-category="gaming">
+                <div class="card h-100 border-0 shadow-lg hover-lift product-card">
+                    <div class="position-relative overflow-hidden">
+                        <img src="../IMG/pc7.png" class="card-img-top" style="height: 280px; object-fit: cover; cursor: pointer;" alt="RTX 4070 Ti Gaming PC"
+                        data-bs-toggle="modal" data-bs-target="#productDetailModal7">
+                    </div>
+                    <div class="card-body p-4">
+                        <h6 class="fw-bold mb-2 text-truncate" title="RTX 4070 Gaming Pro">RTX 4070 Gaming Pro</h6>
+                        <p class="text-muted small mb-3">Ryzen 7 7800X3D | RTX 4070 | 32GB | 1TB</p>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="h5 fw-bold text-primary">24.999.000đ</span>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <span class="ms-1 small">(189)</span>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-primary w-100 fw-bold add-to-cart fs-6 py-2" 
+                                    data-product='{"id":7,"name":"RTX 4070 Gaming Pro","price":24999000,"img":"../IMG/product4.jpg","category":"gaming"}'>
+                                <i class="bi bi-cart-plus me-1"></i>Thêm giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Chi tiet san pham-->
+            <div class="modal fade" id="productDetailModal7" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-centered">
+                    <div class="modal-content border-0 shadow-lg">
+                        <div class="modal-header border-0 pb-0">
+                            <h5 class="modal-title fw-bold text-danger"><i class="bi bi-fire me-2"></i>Gaming Performance Pro</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body p-4">
+                            <div class="row align-items-center">
+                                <div class="col-md-5 text-center">
+                                    <img src="../IMG/pc7.png" class="img-fluid rounded mb-3" alt="RTX 4070 Gaming Pro" style="max-height: 350px;">
+                                    <div class="p-2 bg-danger bg-opacity-10 border border-danger border-opacity-25 rounded text-white small fw-bold">
+                                        <i class="bi bi-lightning-fill me-1"></i> Best-seller Gaming 2024
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-7">
+                                     <a href="../HTML/product-detail7.html" class="text-decoration-none">
+                                    <h2 class="fw-bold mb-1">RTX 4070 Gaming Pro</h2>
+                                    <div class="text-warning mb-2">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <span class="text-muted small ms-2">(189 đánh giá)</span>
+                                    </div>
+                                    <h3 class="text-primary fw-bold mb-4">24.999.000đ</h3>
+                                    </a>
+                                    <div class="bg-light p-3 rounded mb-4 border-start border-4 border-primary">
+                                        <h6 class="fw-bold small mb-2 text-uppercase">Cấu hình chi tiết:</h6>
+                                        <ul class="list-unstyled small mb-0" style="line-height: 1.8;">
+                                            <li><strong>CPU:</strong> AMD Ryzen 7 7800X3D (Vua chơi game)</li>
+                                            <li><strong>VGA:</strong> NVIDIA GeForce RTX 4070 12GB GDDR6X</li>
+                                            <li><strong>RAM:</strong> 32GB DDR5 Bus 6000MHz RGB</li>
+                                            <li><strong>Storage:</strong> 1TB SSD NVMe Gen 4x4</li>
+                                            <li><strong>Cooling:</strong> Tản nhiệt nước AIO 240mm</li>
+                                        </ul>
+                                    </div>
+
+                                    <p class="text-muted small">
+                                        Sự kết hợp hoàn hảo giữa CPU có bộ nhớ đệm 3D V-Cache và card đồ họa thế hệ mới. Đây là cỗ máy chuyên trị các tựa game Esport với mức FPS cực cao và ổn định tuyệt đối.
+                                    </p>
+
+                                    <div class="d-grid mt-4">
+                                        <button class="btn btn-primary btn-lg fw-bold shadow-sm">
+                                            <i class="bi bi-cart-plus me-2"></i>Thêm vào giỏ hàng
+                                        </button>
+                                           <a href="../HTML/product-detail7.html" class="btn btn-outline-secondary fw-bold mt-2">Xem đánh giá & Bình luận</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 8 - Workstation -->
+            <div class="col-xl-3 col-lg-4 col-md-6 product-item" data-category="workstation">
+                <div class="card h-100 border-0 shadow-lg hover-lift product-card">
+                    <div class="position-relative overflow-hidden">
+                        <img src="../IMG/pc8.png" class="card-img-top" style="height: 280px; object-fit: cover; cursor: pointer;" alt="RTX 4070 Ti Gaming PC"
+                        data-bs-toggle="modal" data-bs-target="#productDetailModal8">
+                    </div>
+                    <div class="card-body p-4">
+                        <h6 class="fw-bold mb-2 text-truncate" title="Xeon Workstation W-3400">Xeon Workstation W-3400</h6>
+                        <p class="text-muted small mb-3">Xeon W-3400 | 64GB ECC | RTX A6000 | 2TB</p>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="h5 fw-bold text-primary">89.999.000đ</span>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-half fs-6"></i>
+                                <span class="ms-1 small">(67)</span>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-primary w-100 fw-bold add-to-cart fs-6 py-2" 
+                                    data-product='{"id":8,"name":"Xeon Workstation W-3400","price":89999000,"img":"../IMG/product3.jpg","category":"workstation"}'>
+                                <i class="bi bi-cart-plus me-1"></i>Thêm giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Chi tiet san pham-->
+            <div class="modal fade" id="productDetailModal8" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-centered">
+                    <div class="modal-content border-0 shadow-lg">
+                        <div class="modal-header border-0 pb-0">
+                            <h5 class="modal-title fw-bold text-dark"><i class="bi bi-cpu-fill me-2"></i>Professional Workstation</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body p-4">
+                            <div class="row align-items-center">
+                                <div class="col-md-5 text-center">
+                                    <img src="../IMG/pc8.png" class="img-fluid rounded mb-3" alt="Xeon Workstation" style="max-height: 350px;">
+                                    <div class="p-3 bg-dark rounded text-white small shadow-sm">
+                                        <div class="d-flex justify-content-between mb-1">
+                                            <span>Độ ổn định:</span>
+                                            <span class="text-info">100% 24/7</span>
+                                        </div>
+                                        <div class="progress" style="height: 5px;">
+                                            <div class="progress-bar bg-info" style="width: 100%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-7">
+                                     <a href="../HTML/product-detail8.html" class="text-decoration-none">
+                                    <h2 class="fw-bold mb-1 text-dark">Xeon Workstation W-3400</h2>
+                                    <div class="badge bg-dark mb-3">Dòng chuyên dụng cho AI & Rendering</div>
+                                    <h3 class="text-primary fw-bold mb-4">89.999.000đ</h3>
+                                    </a>
+                                    <div class="bg-light p-3 rounded mb-4 border-start border-4 border-dark">
+                                        <h6 class="fw-bold small mb-3 text-uppercase"><i class="bi bi-layers-half me-2"></i>Thông số phần cứng:</h6>
+                                        <ul class="list-unstyled small mb-0" style="line-height: 1.8;">
+                                            <li><strong>CPU:</strong> Intel Xeon W-3400 (Chuyên dụng Workstation)</li>
+                                            <li><strong>VGA:</strong> NVIDIA RTX A6000 48GB GDDR6 (Quadro)</li>
+                                            <li><strong>RAM:</strong> 64GB DDR5 ECC (Tự sửa lỗi dữ liệu)</li>
+                                            <li><strong>SSD:</strong> 2TB Enterprise NVMe Gen4</li>
+                                            <li><strong>Main:</strong> W790 Chipset High-End</li>
+                                        </ul>
+                                    </div>
+
+                                    <p class="text-muted small">
+                                        Được thiết kế cho các tác vụ nặng nhất như huấn luyện AI, Deep Learning và Render kiến trúc quy mô lớn. Hệ thống hỗ trợ bộ nhớ ECC giúp tránh lỗi màn hình xanh khi làm việc liên tục trong nhiều ngày.
+                                    </p>
+
+                                    <div class="d-grid mt-4">
+                                        <button class="btn btn-dark btn-lg fw-bold shadow-sm">
+                                            <i class="bi bi-cart-plus me-2"></i>Thêm vào giỏ hàng
+                                        </button>
+                                           <a href="../HTML/product-detail8.html" class="btn btn-outline-secondary fw-bold mt-2">Xem đánh giá & Bình luận</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 9 - Office Sale -->
+            <div class="col-xl-3 col-lg-4 col-md-6 product-item" data-category="office sale">
+                <div class="card h-100 border-0 shadow-lg hover-lift product-card">
+                    <div class="position-relative overflow-hidden">
+                        <img src="../IMG/pc9.png" class="card-img-top" style="height: 280px; object-fit: cover; cursor: pointer;" alt="RTX 4070 Ti Gaming PC"
+                        data-bs-toggle="modal" data-bs-target="#productDetailModal9">
+                    </div>
+                    <div class="card-body p-4">
+                        <h6 class="fw-bold mb-2 text-truncate" title="Office i3 Economy">Office i3 Economy</h6>
+                        <p class="text-muted small mb-3">i3-14100 | 8GB | 256GB SSD | Win11 Home</p>
+                                                <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div>
+                                <span class="h5 fw-bold text-primary">5.999.000đ</span>
+                                <small class="text-decoration-line-through text-muted ms-2">7.099.000đ</small>
+                            </div>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star fs-6"></i>
+                                <span class="ms-1 small">(312)</span>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-primary w-100 fw-bold add-to-cart fs-6 py-2" 
+                                    data-product='{"id":9,"name":"Office i3 Economy","price":5999000,"img":"../IMG/product2.jpg","category":"office"}'>
+                                <i class="bi bi-cart-plus me-1"></i>Thêm giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Chi tiet san pham-->
+            <div class="modal fade" id="productDetailModal9" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-centered">
+                    <div class="modal-content border-0 shadow-lg">
+                        <div class="modal-header border-0 pb-0">
+                            <div class="badge bg-warning text-dark px-3 py-2">TIẾT KIỆM CHI PHÍ</div>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body p-4">
+                            <div class="row align-items-center">
+                                <div class="col-md-5 text-center">
+                                    <img src="../IMG/pc9.png" class="img-fluid rounded mb-3" alt="Office i3 Economy" style="max-height: 300px;">
+                                    <div class="text-muted small">
+                                        <i class="bi bi-check-lg text-success me-1"></i>Sẵn hàng tại showroom
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-7">
+                                     <a href="../HTML/product-detail9.html" class="text-decoration-none">
+                                    <h2 class="fw-bold mb-1">Office i3 Economy</h2>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <h3 class="text-primary fw-bold mb-0">5.999.000đ</h3>
+                                        </a>
+                                        <span class="text-muted text-decoration-line-through ms-3 small">7.099.000đ</span>
+                                    </div>
+                                    
+                                    <div class="bg-light p-3 rounded mb-4">
+                                        <h6 class="fw-bold small mb-2 text-uppercase text-secondary">Cấu hình văn phòng chuẩn:</h6>
+                                        <ul class="list-unstyled small mb-0">
+                                            <li class="mb-2"><i class="bi bi-cpu me-2"></i><strong>CPU:</strong> Intel Core i3-14100 (Thế hệ mới nhất)</li>
+                                            <li class="mb-2"><i class="bi bi-memory me-2"></i><strong>RAM:</strong> 8GB DDR4 Bus 3200MHz</li>
+                                            <li class="mb-2"><i class="bi bi-hdd-network me-2"></i><strong>SSD:</strong> 256GB NVMe M.2 siêu tốc</li>
+                                            <li class="mb-2"><i class="bi bi-windows me-2"></i><strong>OS:</strong> Windows 11 Home Bản quyền</li>
+                                            <li><i class="bi bi-box-seam me-2"></i><strong>Case:</strong> Vỏ case văn phòng gọn nhẹ</li>
+                                        </ul>
+                                    </div>
+
+                                    <p class="text-muted small mb-4">
+                                        Giải pháp hoàn hảo cho học sinh, sinh viên và nhân viên hành chính. Đáp ứng cực tốt các ứng dụng Office, Zoom, Teams và các phần mềm bán hàng. Hoạt động bền bỉ, êm ái và siêu tiết kiệm điện.
+                                    </p>
+
+                                    <div class="d-grid">
+                                        <button class="btn btn-primary btn-lg fw-bold">
+                                            <i class="bi bi-cart-plus me-2"></i>Thêm vào giỏ hàng
+                                        </button>
+                                           <a href="../HTML/product-detail9.html" class="btn btn-outline-secondary fw-bold mt-2">Xem đánh giá & Bình luận</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 10 - Gaming -->
+            <div class="col-xl-3 col-lg-4 col-md-6 product-item" data-category="gaming">
+                <div class="card h-100 border-0 shadow-lg hover-lift product-card">
+                    <div class="position-relative overflow-hidden">
+                       <img src="../IMG/pc10.png" class="card-img-top" style="height: 280px; object-fit: cover; cursor: pointer;" alt="RTX 4070 Ti Gaming PC"
+                        data-bs-toggle="modal" data-bs-target="#productDetailModal10">
+                    </div>
+                    <div class="card-body p-4">
+                        <h6 class="fw-bold mb-2 text-truncate" title="RTX 4060 Ti Gaming">PC Gaming Render Pro</h6>
+                        <p class="text-muted small mb-3">i5-13400F | RTX 4060 Ti | 16GB DDR5 | 1TB</p>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="h5 fw-bold text-primary">18.499.000đ</span>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-half fs-6"></i>
+                                <span class="ms-1 small">(98)</span>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-primary w-100 fw-bold add-to-cart fs-6 py-2" 
+                                    data-product='{"id":10,"name":"RTX 4060 Ti Gaming","price":18499000,"img":"../IMG/product1.jpg","category":"gaming"}'>
+                                <i class="bi bi-cart-plus me-1"></i>Thêm giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Chi tiet san pham-->
+            <div class="modal fade" id="productDetailModal10" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-centered">
+                    <div class="modal-content border-0 shadow-lg">
+                        <div class="modal-header border-0 pb-0">
+                            <div class="badge bg-primary px-3 py-2"><i class="bi bi-cpu me-1"></i> CẤU HÌNH ĐỒ HỌA</div>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body p-4">
+                            <div class="row align-items-center">
+                                <div class="col-md-5 text-center">
+                                    <img src="../IMG/pc10.png" class="img-fluid rounded mb-3" alt="PC Gaming Render Pro" style="max-height: 320px;">
+                                    <div class="alert alert-info p-2 small">
+                                        <i class="bi bi-gear-fill spin me-2"></i>Tối ưu cho Adobe & Blender
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-7">
+                                    <a href="../HTML/product-detail10.html" class="text-decoration-none">
+                                    <h2 class="fw-bold mb-1 text-dark">PC Gaming Render Pro</h2>
+                                    <div class="mb-3">
+                                        <i class="bi bi-star-fill text-warning"></i>
+                                        <i class="bi bi-star-fill text-warning"></i>
+                                        <i class="bi bi-star-fill text-warning"></i>
+                                        <i class="bi bi-star-fill text-warning"></i>
+                                        <i class="bi bi-star-half text-warning"></i>
+                                        <span class="ms-1 small text-muted">(98 đánh giá)</span>
+                                    </div>
+                                    <h3 class="text-primary fw-bold mb-4">18.499.000đ</h3>
+                                    </a>
+                                    <div class="bg-light p-3 rounded mb-4">
+                                        <h6 class="fw-bold small mb-3 text-uppercase text-primary border-bottom pb-2">Thông số kỹ thuật:</h6>
+                                        <table class="table table-sm table-borderless mb-0 small">
+                                            <tr><td><strong>CPU:</strong></td><td>Intel Core i5-13400F (10 nhân, 16 luồng)</td></tr>
+                                            <tr><td><strong>VGA:</strong></td><td>NVIDIA GeForce RTX 4060 Ti 8GB GDDR6</td></tr>
+                                            <tr><td><strong>RAM:</strong></td><td>16GB DDR5 5200MHz High Speed</td></tr>
+                                            <tr><td><strong>SSD:</strong></td><td>1TB NVMe PCIe Gen4 x4</td></tr>
+                                            <tr><td><strong>PSU:</strong></td><td>650W 80 Plus Bronze Nhật Bản</td></tr>
+                                        </table>
+                                    </div>
+
+                                    <p class="text-muted small mb-4">
+                                        Dòng máy lý tưởng cho những ai vừa muốn chơi game mượt mà vừa cần hiệu năng mạnh mẽ để Render video 2K, thiết kế 3D. Card đồ họa RTX 4060 Ti hỗ trợ DLSS 3 giúp tăng FPS vượt trội trong các tựa game mới nhất.
+                                    </p>
+
+                                    <div class="d-grid">
+                                        <button class="btn btn-primary btn-lg fw-bold shadow">
+                                            <i class="bi bi-cart-plus me-2"></i>Thêm vào giỏ hàng ngay
+                                        </button>
+                                           <a href="../HTML/product-detail10.html" class="btn btn-outline-secondary fw-bold mt-2">Xem đánh giá & Bình luận</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 11 - Workstation Sale -->
+            <div class="col-xl-3 col-lg-4 col-md-6 product-item" data-category="workstation sale">
+                <div class="card h-100 border-0 shadow-lg hover-lift product-card">
+                    <div class="position-relative overflow-hidden">
+                        <img src="../IMG/pc11.png" class="card-img-top" style="height: 280px; object-fit: cover; cursor: pointer;" alt="RTX 4070 Ti Gaming PC"
+                        data-bs-toggle="modal" data-bs-target="#productDetailModal11">
+                    </div>
+                    <div class="card-body p-4">
+                        <h6 class="fw-bold mb-2 text-truncate" title="Ryzen Threadripper Pro 5995WX">Ryzen Threadripper Pro</h6>
+                        <p class="text-muted small mb-3">TR Pro 5995WX | 64GB | RTX A5000 | 2TB</p>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div>
+                                <span class="h5 fw-bold text-primary">129.999.000đ</span>
+                                <small class="text-decoration-line-through text-muted ms-2">144.999.000đ</small>
+                            </div>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star fs-6"></i>
+                                <span class="ms-1 small">(23)</span>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-primary w-100 fw-bold add-to-cart fs-6 py-2" 
+                                    data-product='{"id":11,"name":"Ryzen Threadripper Pro 5995WX","price":129999000,"img":"../IMG/product3.jpg","category":"workstation"}'>
+                                <i class="bi bi-cart-plus me-1"></i>Thêm giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Chi tiet san pham-->
+            <div class="modal fade" id="productDetailModal11" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-centered">
+                    <div class="modal-content border-0 shadow-lg bg-dark text-white">
+                        <div class="modal-header border-0 pb-0">
+                            <div class="badge bg-danger px-3 py-2">ULTIMATE WORKSTATION</div>
+                            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body p-4">
+                            <div class="row align-items-center">
+                                <div class="col-md-5 text-center">
+                                    <img src="../IMG/pc11.png" class="img-fluid rounded mb-3" alt="Threadripper Pro" style="max-height: 350px; filter: drop-shadow(0 0 15px rgba(255,0,0,0.2));">
+                                    <div class="p-3 border border-secondary rounded bg-black bg-opacity-50">
+                                        <h6 class="fw-bold mb-1 text-danger small"><i class="bi bi-award me-2"></i>Dịch vụ đặc quyền:</h6>
+                                        <ul class="list-unstyled mb-0 x-small text-start ps-2" style="font-size: 0.8rem;">
+                                            <li><i class="bi bi-check2 text-danger me-1"></i>Bảo trì tận nơi 12 tháng</li>
+                                            <li><i class="bi bi-check2 text-danger me-1"></i>Hỗ trợ kỹ thuật 24/7</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-7">
+                                    <a href="../HTML/product-detail11.html" class="text-decoration-none">
+                                    <h2 class="fw-bold mb-1">Ryzen Threadripper Pro</h2>
+                                    <p class="text-secondary small mb-3">Model: 5995WX Professional Series</p>
+                                    
+                                    <div class="d-flex align-items-center mb-4">
+                                        <h3 class="text-danger fw-bold mb-0">129.999.000đ</h3>
+                                        <span class="text-muted text-decoration-line-through ms-3 small">144.999.000đ</span>
+                                        <span class="badge bg-danger ms-2">-10%</span>
+                                    </div>
+                                    </a>
+                                    <div class="bg-secondary bg-opacity-25 p-3 rounded mb-4">
+                                        <h6 class="fw-bold small mb-3 text-uppercase text-danger">Siêu cấu hình đồ họa:</h6>
+                                        <table class="table table-sm table-dark table-borderless mb-0 small">
+                                            <tr><td class="text-secondary">Vi xử lý:</td><td>AMD Threadripper Pro 5995WX (64 nhân)</td></tr>
+                                            <tr><td class="text-secondary">Đồ họa:</td><td>NVIDIA RTX A5000 24GB ECC</td></tr>
+                                            <tr><td class="text-secondary">Bộ nhớ:</td><td>64GB DDR4 RECC (Hỗ trợ up to 2TB)</td></tr>
+                                            <tr><td class="text-secondary">Lưu trữ:</td><td>2TB NVMe Gen4 Enterprise</td></tr>
+                                            <tr><td class="text-secondary">Nguồn:</td><td>1200W Platinum Full Modular</td></tr>
+                                        </table>
+                                    </div>
+
+                                    <p class="text-secondary small mb-4">
+                                        Quái vật hiệu năng dành cho các studio điện ảnh và trung tâm nghiên cứu AI. Với 64 nhân vật lý, việc Render các khung hình 8K phức tạp hay tính toán dữ liệu lớn trở nên nhanh chóng hơn bao giờ hết.
+                                    </p>
+
+                                    <div class="d-grid gap-2">
+                                        <button class="btn btn-danger btn-lg fw-bold">
+                                            <i class="bi bi-cart-plus me-2"></i>Đặt hàng siêu phẩm
+                                        </button>
+                                        <button class="btn btn-outline-light btn-sm fw-bold">
+                                            <i class="bi bi-telephone me-2"></i>Liên hệ chuyên gia tư vấn
+                                        </button>
+                                           <a href="../HTML/product-detail11.html" class="btn btn-outline-light fw-bold mt-2">Xem đánh giá & Bình luận</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 12 - Office -->
+            <div class="col-xl-3 col-lg-4 col-md-6 product-item" data-category="office">
+                <div class="card h-100 border-0 shadow-lg hover-lift product-card">
+                    <div class="position-relative overflow-hidden">
+                       <img src="../IMG/pc12.png" class="card-img-top" style="height: 280px; object-fit: cover; cursor: pointer;" alt="RTX 4070 Ti Gaming PC"
+                        data-bs-toggle="modal" data-bs-target="#productDetailModal12">
+                    </div>
+                    <div class="card-body p-4 mt-3">
+                        <h6 class="fw-bold mb-2 text-truncate" title="Office Ryzen 5 Pro">Office Ryzen 5 Pro</h6>
+                        <p class="text-muted small mb-3">Ryzen 5 7600 | 16GB DDR5 | 512GB SSD | WiFi 6E</p>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="h5 fw-bold text-primary">9.799.000đ</span>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <i class="bi bi-star-fill fs-6"></i>
+                                <span class="ms-1 small">(145)</span>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-primary w-100 fw-bold add-to-cart fs-6 py-2" 
+                                    data-product='{"id":12,"name":"Office Ryzen 5 Pro","price":9799000,"img":"../IMG/product2.jpg","category":"office"}'>
+                                <i class="bi bi-cart-plus me-1"></i>Thêm giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Chi tiet san pham-->
+        <div class="modal fade" id="productDetailModal12" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content border-0 shadow-lg">
+                    <div class="modal-header border-0 pb-0">
+                        <div class="badge bg-info text-dark px-3 py-2"><i class="bi bi-cpu me-1"></i> OFFICE PERFORMANCE</div>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-4">
+                        <div class="row align-items-center">
+                            <div class="col-md-5 text-center">
+                                <img src="../IMG/pc12.png" class="img-fluid rounded mb-3" alt="Office Ryzen 5 Pro" style="max-height: 300px;">
+                                <div class="d-flex justify-content-center gap-2">
+                                    <span class="badge rounded-pill bg-light text-dark border">WiFi 6E</span>
+                                    <span class="badge rounded-pill bg-light text-dark border">Bluetooth 5.3</span>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-7">
+                                  <a href="../HTML/product-detail12.html" class="text-decoration-none">
+                                <h2 class="fw-bold mb-1">Office Ryzen 5 Pro</h2>
+                                <div class="text-warning small mb-3">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <span class="text-muted ms-2">(145 khách hàng hài lòng)</span>
+                                </div>
+                                <h3 class="text-primary fw-bold mb-4">9.799.000đ</h3>
+                                </a>
+                                <div class="bg-light p-3 rounded mb-4 border-start border-4 border-info">
+                                    <h6 class="fw-bold small mb-2 text-uppercase">Thông số kỹ thuật Pro:</h6>
+                                    <ul class="list-unstyled small mb-0" style="line-height: 2;">
+                                        <li><i class="bi bi-check-circle-fill text-info me-2"></i><strong>CPU:</strong> AMD Ryzen 5 7600 (Up to 5.1GHz)</li>
+                                        <li><i class="bi bi-check-circle-fill text-info me-2"></i><strong>RAM:</strong> 16GB DDR5 Bus 5200MHz</li>
+                                        <li><i class="bi bi-check-circle-fill text-info me-2"></i><strong>SSD:</strong> 512GB NVMe M.2 Gen4</li>
+                                        <li><i class="bi bi-check-circle-fill text-info me-2"></i><strong>Đồ họa:</strong> AMD Radeon Graphics (Tích hợp)</li>
+                                        <li><i class="bi bi-check-circle-fill text-info me-2"></i><strong>Nguồn:</strong> 500W Chuẩn 80 Plus</li>
+                                    </ul>
+                                </div>
+
+                                <p class="text-muted small">
+                                    Đây là dòng máy văn phòng hiệu năng cao sử dụng nền tảng DDR5 mới nhất. Phù hợp cho người dùng cần xử lý dữ liệu lớn, chạy nhiều máy ảo hoặc làm đồ họa 2D (Photoshop, AI) mượt mà trong không gian làm việc chuyên nghiệp.
+                                </p>
+
+                                <div class="d-grid mt-4">
+                                    <button class="btn btn-primary btn-lg fw-bold">
+                                        <i class="bi bi-cart-plus me-2"></i>Thêm vào giỏ hàng
+                                    </button>
+                                       <a href="../HTML/product-detail12.html" class="btn btn-outline-light fw-bold mt-2">Xem đánh giá & Bình luận</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     
+    <!-- Trust Badges (GIỐNG PRODUCTS) -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="trust-badge h-100 p-4 border rounded-4 shadow-sm hover-lift">
+                        <div class="trust-icon mb-3">
+                            <i class="bi bi-lock-fill text-primary fs-1"></i>
+                        </div>
+                        <h6 class="fw-bold mb-0">Thanh toán<br>an toàn</h6>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="trust-badge h-100 p-4 border rounded-4 shadow-sm hover-lift">
+                        <div class="trust-icon mb-3">
+                            <i class="bi bi-truck text-success fs-1"></i>
+                        </div>
+                        <h6 class="fw-bold mb-0">Giao hàng<br>toàn quốc</h6>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="trust-badge h-100 p-4 border rounded-4 shadow-sm hover-lift">
+                        <div class="trust-icon mb-3">
+                            <i class="bi bi-headset text-info fs-1"></i>
+                        </div>
+                        <h6 class="fw-bold mb-0">Hỗ trợ<br>24/7</h6>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="trust-badge h-100 p-4 border rounded-4 shadow-sm hover-lift">
+                        <div class="trust-icon mb-3">
+                            <i class="bi bi-shield-check text-warning fs-1"></i>
+                        </div>
+                        <h6 class="fw-bold mb-0">Bảo hành<br>36 tháng</h6>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="trust-badge h-100 p-4 border rounded-4 shadow-sm hover-lift">
+                        <div class="trust-icon mb-3">
+                            <i class="bi bi-arrow-counterclockwise text-danger fs-1"></i>
+                        </div>
+                        <h6 class="fw-bold mb-0">Đổi trả<br>7 ngày</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold mb-3">Chọn theo nhu cầu</h2>
+            <p class="lead text-muted">Hàng ngàn cấu hình sẵn sàng phục vụ bạn</p>
+        </div>
+        
+        <ul class="nav nav-pills justify-content-center mb-5 px-3 gap-3" id="categoryTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active px-4 py-3 fw-bold shadow-sm" id="gaming-tab" data-bs-toggle="tab" data-bs-target="#gaming" type="button">
+                    <i class="bi bi-fire me-2"></i>Gaming PC
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link px-4 py-3 fw-bold shadow-sm" id="office-tab" data-bs-toggle="tab" data-bs-target="#office" type="button">
+                    <i class="bi bi-building me-2"></i>Office PC
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link px-4 py-3 fw-bold shadow-sm" id="workstation-tab" data-bs-toggle="tab" data-bs-target="#workstation" type="button">
+                    <i class="bi bi-cpu me-2"></i>Workstation
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content" id="categoryTabContent">
+            
+            <div class="tab-pane fade show active" id="gaming" role="tabpanel">
+                <div class="row g-4 justify-content-center">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card product-card h-100 border-0 shadow-sm hover-lift">
+                            <div class="position-relative">
+                                <span class="badge bg-danger position-absolute top-0 start-0 m-3">HOT</span>
+                                <img src="../IMG/pc1.png" class="card-img-top p-3" style="height: 220px; object-fit: contain;" alt="Gaming PC">
+                            </div>
+                            <div class="card-body p-4">
+                                <h6 class="fw-bold mb-1">RTX 4090 Ultra Gaming</h6>
+                                <p class="text-muted small mb-3">Core i9-14900K | 64GB | RTX 4090</p>
+                                <div class="h5 fw-bold text-primary mb-3">34.499.000đ</div>
+                                <a href="../HTML/product-detail.html" class="btn btn-outline-primary w-100 fw-bold">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+
+            <div class="tab-pane fade" id="office" role="tabpanel">
+                <div class="row g-4 justify-content-center">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card product-card h-100 border-0 shadow-sm hover-lift">
+                            <div class="position-relative">
+                                <span class="badge bg-info text-dark position-absolute top-0 start-0 m-3">Best Seller</span>
+                                <img src="../IMG/pc12.png" class="card-img-top p-3" style="height: 220px; object-fit: contain;" alt="Office PC">
+                            </div>
+                            <div class="card-body p-4">
+                                <h6 class="fw-bold mb-1">Office Ryzen 5 Pro</h6>
+                                <p class="text-muted small mb-3">Ryzen 5 7600 | 16GB DDR5 | WiFi 6E</p>
+                                <div class="h5 fw-bold text-primary mb-3">9.799.000đ</div>
+                                <a href="product-detail12.html" class="btn btn-outline-primary w-100 fw-bold">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="workstation" role="tabpanel">
+                <div class="row g-4 justify-content-center">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card product-card h-100 border-0 shadow-sm hover-lift">
+                            <div class="position-relative">
+                                <span class="badge bg-dark position-absolute top-0 start-0 m-3">Ultimate</span>
+                                <img src="../IMG/pc11.png" class="card-img-top p-3" style="height: 220px; object-fit: contain;" alt="Workstation">
+                            </div>
+                            <div class="card-body p-4">
+                                <h6 class="fw-bold mb-1">Threadripper Pro 5995WX</h6>
+                                <p class="text-muted small mb-3">64 Cores | RTX A5000 | 64GB ECC</p>
+                                <div class="h5 fw-bold text-danger mb-3">129.999.000đ</div>
+                                <a href="product-detail11.html" class="btn btn-outline-danger w-100 fw-bold">Xem cấu hình</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="products.html" class="btn btn-primary btn-lg px-5 py-3 fw-bold shadow-lg">
+                <i class="bi bi-grid-3x3-gap me-2"></i>Khám phá tất cả sản phẩm
+            </a>
+        </div>
+    </div>
+</section>
+
+          <!-- No Products Message -->
+        <div class="row mt-5" id="noProducts" style="display: none;">
+            <div class="col-12 text-center py-5">
+                <i class="bi bi-search display-1 text-muted mb-4"></i>
+                <h3 class="fw-bold text-muted mb-3">Không tìm thấy sản phẩm</h3>
+                <p class="text-muted mb-4">Thử thay đổi từ khóa tìm kiếm hoặc bộ lọc để xem thêm sản phẩm.</p>
+                <button class="btn btn-primary px-4" onclick="resetFilters()">
+                    <i class="bi bi-arrow-counterclockwise me-2"></i>Đặt lại bộ lọc
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trust Badges (GIỐNG INDEX) -->
+    <section class="py-5 bg-white mt-5">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="trust-badge h-100 p-4 border rounded-4 shadow-sm hover-lift">
+                        <div class="trust-icon mb-3">
+                            <i class="bi bi-lock-fill text-primary fs-1"></i>
+                        </div>
+                        <h6 class="fw-bold mb-0">Thanh toán<br>an toàn</h6>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="trust-badge h-100 p-4 border rounded-4 shadow-sm hover-lift">
+                        <div class="trust-icon mb-3">
+                            <i class="bi bi-truck text-success fs-1"></i>
+                        </div>
+                        <h6 class="fw-bold mb-0">Giao hàng<br>toàn quốc</h6>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="trust-badge h-100 p-4 border rounded-4 shadow-sm hover-lift">
+                                                <div class="trust-icon mb-3">
+                            <i class="bi bi-headset text-info fs-1"></i>
+                        </div>
+                        <h6 class="fw-bold mb-0">Hỗ trợ<br>24/7</h6>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="trust-badge h-100 p-4 border rounded-4 shadow-sm hover-lift">
+                        <div class="trust-icon mb-3">
+                            <i class="bi bi-shield-check text-warning fs-1"></i>
+                        </div>
+                        <h6 class="fw-bold mb-0">Bảo hành<br>36 tháng</h6>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="trust-badge h-100 p-4 border rounded-4 shadow-sm hover-lift">
+                        <div class="trust-icon mb-3">
+                            <i class="bi bi-arrow-counterclockwise text-danger fs-1"></i>
+                        </div>
+                        <h6 class="fw-bold mb-0">Đổi trả<br>7 ngày</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- CTA Section -->
+    <section class="py-5 bg-gradient bg-dark text-white">
+        <div class="container text-center">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="display-4 fw-bold mb-4">Chưa tìm được PC ưng ý?</h2>
+                    <p class="lead fs-4 mb-5 opacity-90">Liên hệ tư vấn viên để được thiết kế cấu hình theo nhu cầu riêng</p>
+                    <div class="d-flex flex-column flex-md-row gap-3 justify-content-center">
+                        <a href="product-detail.html" class="btn btn-warning btn-lg px-5 py-3 fw-bold fs-5 shadow-lg">
+                            <i class="bi bi-shop me-2"></i>Tiếp tục mua sắm
+                        </a>
+                        <a href="tel:1900636999" class="btn btn-outline-light btn-lg px-5 py-3 fw-bold fs-5">
+                            <i class="bi bi-telephone me-2"></i>Gọi ngay 1900 636 999
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (GIỐNG INDEX 100%) -->
+    <footer class="bg-dark text-white py-5 mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="fw-bold mb-4">
+                        <i class="bi bi-pc-display-horizontal me-2 text-primary"></i>TechPC Shop
+                    </h5>
+                    <p class="text-muted mb-4">Chuyên cung cấp PC Gaming, Workstation, Office PC chính hãng. Bảo hành 36 tháng, hỗ trợ kỹ thuật 24/7.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-zalo"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-4">Sản phẩm</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="products.html?cat=gaming" class="text-muted text-decoration-none">Gaming PC</a></li>
+                        <li class="mb-2"><a href="products.html?cat=office" class="text-muted text-decoration-none">Office PC</a></li>
+                        <li class="mb-2"><a href="products.html?cat=workstation" class="text-muted text-decoration-none">Workstation</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Mini PC</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Custom Build</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-4">Dịch vụ</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Tư vấn cấu hình</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Lắp ráp PC</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Nâng cấp PC</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Bảo hành</a></li>
+                        <li><a href="contact.html" class="text-muted text-decoration-none">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-4">Hỗ trợ</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Hướng dẫn mua hàng</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Chính sách đổi trả</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Bảo hành điện tử</a></li>
+                        <li class="mb-2"><a href="#" class="text-muted text-decoration-none">Câu hỏi thường gặp</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-4">Liên hệ</h6>
+                    <div class="mb-3">
+                        <i class="bi bi-telephone text-primary me-2"></i>
+                        <a href="tel:1900636999" class="text-muted text-decoration-none">1900 636 999</a>
+                    </div>
+                    <div class="mb-3">
+                        <i class="bi bi-envelope text-primary me-2"></i>
+                        <a href="mailto:support@techpc.vn" class="text-muted text-decoration-none">support@techpc.vn</a>
+                    </div>
+                    <div>
+                        <i class="bi bi-geo-alt text-primary me-2"></i>
+                        123 Nguyễn Trãi, Q.5<br>
+                        <small class="text-muted">TP. Hồ Chí Minh</small>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 opacity-25">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <small class="text-muted">
+                        &copy; 2024 TechPC Shop. Mã số thuế: 0123456789. All rights reserved.
+                    </small>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="d-flex justify-content-center justify-content-md-end gap-3 flex-wrap">
+                        <span class="badge bg-success fs-6 px-3 py-2 me-2 mb-1">
+                            <i class="bi bi-check-circle me-1"></i>Shopee Mall
+                        </span>
+                        <span class="badge bg-info fs-6 px-3 py-2 me-2 mb-1">
+                            <i class="bi bi-check-circle me-1"></i>Lazada Mall
+                        </span>
+                        <span class="badge bg-warning fs-6 px-3 py-2">
+                            <i class="bi bi-cup-hot me-1"></i>Top 1 PC Gaming
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../JS/jquery-4.0.0.js"></script>
+    <script src="../JS/bootstrap.min.js"></script>
+    <script src="..//JS/cart.js"></script>
+    <script src="../JS/products-page.js"></script>
+</body>
+</html>
